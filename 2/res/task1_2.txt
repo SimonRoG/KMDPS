@@ -1,0 +1,4592 @@
+
+It's time for event in CREATE, time = 0.0
+CREATE state = 0 quantity = 1 tnext = 0.6944128165321746
+PROCESS state = 1 quantity = 0 tnext = 0.5151411062937739
+failure = 0
+
+It's time for event in PROCESS, time = 0.5151411062937739
+CREATE state = 0 quantity = 1 tnext = 0.6944128165321746
+PROCESS state = 0 quantity = 1 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 0.6944128165321746
+CREATE state = 0 quantity = 2 tnext = 2.8022612127327546
+PROCESS state = 1 quantity = 1 tnext = 1.1623151794668147
+failure = 0
+
+It's time for event in PROCESS, time = 1.1623151794668147
+CREATE state = 0 quantity = 2 tnext = 2.8022612127327546
+PROCESS state = 0 quantity = 2 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 2.8022612127327546
+CREATE state = 0 quantity = 3 tnext = 4.621657657959294
+PROCESS state = 1 quantity = 2 tnext = 3.1019763885725853
+failure = 0
+
+It's time for event in PROCESS, time = 3.1019763885725853
+CREATE state = 0 quantity = 3 tnext = 4.621657657959294
+PROCESS state = 0 quantity = 3 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 4.621657657959294
+CREATE state = 0 quantity = 4 tnext = 6.205350659381215
+PROCESS state = 1 quantity = 3 tnext = 5.786916490978721
+failure = 0
+
+It's time for event in PROCESS, time = 5.786916490978721
+CREATE state = 0 quantity = 4 tnext = 6.205350659381215
+PROCESS state = 0 quantity = 4 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 6.205350659381215
+CREATE state = 0 quantity = 5 tnext = 10.138377513242476
+PROCESS state = 1 quantity = 4 tnext = 7.4941550282887786
+failure = 0
+
+It's time for event in PROCESS, time = 7.4941550282887786
+CREATE state = 0 quantity = 5 tnext = 10.138377513242476
+PROCESS state = 0 quantity = 5 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 10.138377513242476
+CREATE state = 0 quantity = 6 tnext = 11.57894220326302
+PROCESS state = 1 quantity = 5 tnext = 10.563824256304008
+failure = 0
+
+It's time for event in PROCESS, time = 10.563824256304008
+CREATE state = 0 quantity = 6 tnext = 11.57894220326302
+PROCESS state = 0 quantity = 6 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 11.57894220326302
+CREATE state = 0 quantity = 7 tnext = 17.835014647925025
+PROCESS state = 1 quantity = 6 tnext = 11.651764470791704
+failure = 0
+
+It's time for event in PROCESS, time = 11.651764470791704
+CREATE state = 0 quantity = 7 tnext = 17.835014647925025
+PROCESS state = 0 quantity = 7 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 17.835014647925025
+CREATE state = 0 quantity = 8 tnext = 21.696647898608013
+PROCESS state = 1 quantity = 7 tnext = 18.119910358567566
+failure = 0
+
+It's time for event in PROCESS, time = 18.119910358567566
+CREATE state = 0 quantity = 8 tnext = 21.696647898608013
+PROCESS state = 0 quantity = 8 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 21.696647898608013
+CREATE state = 0 quantity = 9 tnext = 22.2983121720348
+PROCESS state = 1 quantity = 8 tnext = 23.49650607741435
+failure = 0
+
+It's time for event in CREATE, time = 22.2983121720348
+CREATE state = 0 quantity = 10 tnext = 22.387067054731872
+PROCESS state = 1 quantity = 8 tnext = 23.49650607741435
+failure = 0
+
+It's time for event in CREATE, time = 22.387067054731872
+CREATE state = 0 quantity = 11 tnext = 24.386641403552662
+PROCESS state = 1 quantity = 8 tnext = 23.49650607741435
+failure = 0
+
+It's time for event in PROCESS, time = 23.49650607741435
+CREATE state = 0 quantity = 11 tnext = 24.386641403552662
+PROCESS state = 1 quantity = 9 tnext = 25.868799653382197
+failure = 0
+
+It's time for event in CREATE, time = 24.386641403552662
+CREATE state = 0 quantity = 12 tnext = 26.494684235610865
+PROCESS state = 1 quantity = 9 tnext = 25.868799653382197
+failure = 0
+
+It's time for event in PROCESS, time = 25.868799653382197
+CREATE state = 0 quantity = 12 tnext = 26.494684235610865
+PROCESS state = 1 quantity = 10 tnext = 27.19897708413469
+failure = 0
+
+It's time for event in CREATE, time = 26.494684235610865
+CREATE state = 0 quantity = 13 tnext = 30.806909081820553
+PROCESS state = 1 quantity = 10 tnext = 27.19897708413469
+failure = 0
+
+It's time for event in PROCESS, time = 27.19897708413469
+CREATE state = 0 quantity = 13 tnext = 30.806909081820553
+PROCESS state = 1 quantity = 11 tnext = 28.123342783828715
+failure = 0
+
+It's time for event in PROCESS, time = 28.123342783828715
+CREATE state = 0 quantity = 13 tnext = 30.806909081820553
+PROCESS state = 1 quantity = 12 tnext = 31.045476901201663
+failure = 0
+
+It's time for event in CREATE, time = 30.806909081820553
+CREATE state = 0 quantity = 14 tnext = 30.832504392379654
+PROCESS state = 1 quantity = 12 tnext = 31.045476901201663
+failure = 0
+
+It's time for event in CREATE, time = 30.832504392379654
+CREATE state = 0 quantity = 15 tnext = 39.32432367636324
+PROCESS state = 1 quantity = 12 tnext = 31.045476901201663
+failure = 0
+
+It's time for event in PROCESS, time = 31.045476901201663
+CREATE state = 0 quantity = 15 tnext = 39.32432367636324
+PROCESS state = 1 quantity = 13 tnext = 31.514830085067583
+failure = 0
+
+It's time for event in PROCESS, time = 31.514830085067583
+CREATE state = 0 quantity = 15 tnext = 39.32432367636324
+PROCESS state = 1 quantity = 14 tnext = 32.247384078925855
+failure = 0
+
+It's time for event in PROCESS, time = 32.247384078925855
+CREATE state = 0 quantity = 15 tnext = 39.32432367636324
+PROCESS state = 0 quantity = 15 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 39.32432367636324
+CREATE state = 0 quantity = 16 tnext = 42.92085563990448
+PROCESS state = 1 quantity = 15 tnext = 39.661363505596704
+failure = 0
+
+It's time for event in PROCESS, time = 39.661363505596704
+CREATE state = 0 quantity = 16 tnext = 42.92085563990448
+PROCESS state = 0 quantity = 16 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 42.92085563990448
+CREATE state = 0 quantity = 17 tnext = 43.04031166608977
+PROCESS state = 1 quantity = 16 tnext = 43.612276011950016
+failure = 0
+
+It's time for event in CREATE, time = 43.04031166608977
+CREATE state = 0 quantity = 18 tnext = 47.78580705504756
+PROCESS state = 1 quantity = 16 tnext = 43.612276011950016
+failure = 0
+
+It's time for event in PROCESS, time = 43.612276011950016
+CREATE state = 0 quantity = 18 tnext = 47.78580705504756
+PROCESS state = 1 quantity = 17 tnext = 44.141913064187094
+failure = 0
+
+It's time for event in PROCESS, time = 44.141913064187094
+CREATE state = 0 quantity = 18 tnext = 47.78580705504756
+PROCESS state = 0 quantity = 18 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 47.78580705504756
+CREATE state = 0 quantity = 19 tnext = 47.98599389514124
+PROCESS state = 1 quantity = 18 tnext = 49.00607723617634
+failure = 0
+
+It's time for event in CREATE, time = 47.98599389514124
+CREATE state = 0 quantity = 20 tnext = 48.46850577478916
+PROCESS state = 1 quantity = 18 tnext = 49.00607723617634
+failure = 0
+
+It's time for event in CREATE, time = 48.46850577478916
+CREATE state = 0 quantity = 21 tnext = 52.21931222339035
+PROCESS state = 1 quantity = 18 tnext = 49.00607723617634
+failure = 0
+
+It's time for event in PROCESS, time = 49.00607723617634
+CREATE state = 0 quantity = 21 tnext = 52.21931222339035
+PROCESS state = 1 quantity = 19 tnext = 49.333911148493655
+failure = 0
+
+It's time for event in PROCESS, time = 49.333911148493655
+CREATE state = 0 quantity = 21 tnext = 52.21931222339035
+PROCESS state = 1 quantity = 20 tnext = 49.45295832610073
+failure = 0
+
+It's time for event in PROCESS, time = 49.45295832610073
+CREATE state = 0 quantity = 21 tnext = 52.21931222339035
+PROCESS state = 0 quantity = 21 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 52.21931222339035
+CREATE state = 0 quantity = 22 tnext = 53.10769291595923
+PROCESS state = 1 quantity = 21 tnext = 52.28683826762346
+failure = 0
+
+It's time for event in PROCESS, time = 52.28683826762346
+CREATE state = 0 quantity = 22 tnext = 53.10769291595923
+PROCESS state = 0 quantity = 22 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 53.10769291595923
+CREATE state = 0 quantity = 23 tnext = 54.699196409566646
+PROCESS state = 1 quantity = 22 tnext = 55.064313142619774
+failure = 0
+
+It's time for event in CREATE, time = 54.699196409566646
+CREATE state = 0 quantity = 24 tnext = 56.450347765587075
+PROCESS state = 1 quantity = 22 tnext = 55.064313142619774
+failure = 0
+
+It's time for event in PROCESS, time = 55.064313142619774
+CREATE state = 0 quantity = 24 tnext = 56.450347765587075
+PROCESS state = 1 quantity = 23 tnext = 58.85402286290312
+failure = 0
+
+It's time for event in CREATE, time = 56.450347765587075
+CREATE state = 0 quantity = 25 tnext = 58.886955106760226
+PROCESS state = 1 quantity = 23 tnext = 58.85402286290312
+failure = 0
+
+It's time for event in PROCESS, time = 58.85402286290312
+CREATE state = 0 quantity = 25 tnext = 58.886955106760226
+PROCESS state = 1 quantity = 24 tnext = 58.91974776614944
+failure = 0
+
+It's time for event in CREATE, time = 58.886955106760226
+CREATE state = 0 quantity = 26 tnext = 64.79281722724934
+PROCESS state = 1 quantity = 24 tnext = 58.91974776614944
+failure = 0
+
+It's time for event in PROCESS, time = 58.91974776614944
+CREATE state = 0 quantity = 26 tnext = 64.79281722724934
+PROCESS state = 1 quantity = 25 tnext = 58.91975254430072
+failure = 0
+
+It's time for event in PROCESS, time = 58.91975254430072
+CREATE state = 0 quantity = 26 tnext = 64.79281722724934
+PROCESS state = 0 quantity = 26 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 64.79281722724934
+CREATE state = 0 quantity = 27 tnext = 64.91604211465062
+PROCESS state = 1 quantity = 26 tnext = 65.91109933939448
+failure = 0
+
+It's time for event in CREATE, time = 64.91604211465062
+CREATE state = 0 quantity = 28 tnext = 66.44466814610401
+PROCESS state = 1 quantity = 26 tnext = 65.91109933939448
+failure = 0
+
+It's time for event in PROCESS, time = 65.91109933939448
+CREATE state = 0 quantity = 28 tnext = 66.44466814610401
+PROCESS state = 1 quantity = 27 tnext = 66.06252895156102
+failure = 0
+
+It's time for event in PROCESS, time = 66.06252895156102
+CREATE state = 0 quantity = 28 tnext = 66.44466814610401
+PROCESS state = 0 quantity = 28 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 66.44466814610401
+CREATE state = 0 quantity = 29 tnext = 67.82445559719048
+PROCESS state = 1 quantity = 28 tnext = 67.27365541453456
+failure = 0
+
+It's time for event in PROCESS, time = 67.27365541453456
+CREATE state = 0 quantity = 29 tnext = 67.82445559719048
+PROCESS state = 0 quantity = 29 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 67.82445559719048
+CREATE state = 0 quantity = 30 tnext = 71.54987947837223
+PROCESS state = 1 quantity = 29 tnext = 68.03713232415086
+failure = 0
+
+It's time for event in PROCESS, time = 68.03713232415086
+CREATE state = 0 quantity = 30 tnext = 71.54987947837223
+PROCESS state = 0 quantity = 30 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 71.54987947837223
+CREATE state = 0 quantity = 31 tnext = 72.07412207220054
+PROCESS state = 1 quantity = 30 tnext = 71.8490077676138
+failure = 0
+
+It's time for event in PROCESS, time = 71.8490077676138
+CREATE state = 0 quantity = 31 tnext = 72.07412207220054
+PROCESS state = 0 quantity = 31 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 72.07412207220054
+CREATE state = 0 quantity = 32 tnext = 74.18639612399762
+PROCESS state = 1 quantity = 31 tnext = 72.62683932043416
+failure = 0
+
+It's time for event in PROCESS, time = 72.62683932043416
+CREATE state = 0 quantity = 32 tnext = 74.18639612399762
+PROCESS state = 0 quantity = 32 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 74.18639612399762
+CREATE state = 0 quantity = 33 tnext = 76.62647589786584
+PROCESS state = 1 quantity = 32 tnext = 75.96035207845055
+failure = 0
+
+It's time for event in PROCESS, time = 75.96035207845055
+CREATE state = 0 quantity = 33 tnext = 76.62647589786584
+PROCESS state = 0 quantity = 33 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 76.62647589786584
+CREATE state = 0 quantity = 34 tnext = 78.14518976011792
+PROCESS state = 1 quantity = 33 tnext = 76.68376661281593
+failure = 0
+
+It's time for event in PROCESS, time = 76.68376661281593
+CREATE state = 0 quantity = 34 tnext = 78.14518976011792
+PROCESS state = 0 quantity = 34 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 78.14518976011792
+CREATE state = 0 quantity = 35 tnext = 80.11028631001365
+PROCESS state = 1 quantity = 34 tnext = 80.10664261170453
+failure = 0
+
+It's time for event in PROCESS, time = 80.10664261170453
+CREATE state = 0 quantity = 35 tnext = 80.11028631001365
+PROCESS state = 0 quantity = 35 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 80.11028631001365
+CREATE state = 0 quantity = 36 tnext = 80.30759998281526
+PROCESS state = 1 quantity = 35 tnext = 80.38025736454797
+failure = 0
+
+It's time for event in CREATE, time = 80.30759998281526
+CREATE state = 0 quantity = 37 tnext = 84.57826730549078
+PROCESS state = 1 quantity = 35 tnext = 80.38025736454797
+failure = 0
+
+It's time for event in PROCESS, time = 80.38025736454797
+CREATE state = 0 quantity = 37 tnext = 84.57826730549078
+PROCESS state = 1 quantity = 36 tnext = 81.69658648387941
+failure = 0
+
+It's time for event in PROCESS, time = 81.69658648387941
+CREATE state = 0 quantity = 37 tnext = 84.57826730549078
+PROCESS state = 0 quantity = 37 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 84.57826730549078
+CREATE state = 0 quantity = 38 tnext = 86.32350288630924
+PROCESS state = 1 quantity = 37 tnext = 85.08517208620246
+failure = 0
+
+It's time for event in PROCESS, time = 85.08517208620246
+CREATE state = 0 quantity = 38 tnext = 86.32350288630924
+PROCESS state = 0 quantity = 38 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 86.32350288630924
+CREATE state = 0 quantity = 39 tnext = 87.26297107870188
+PROCESS state = 1 quantity = 38 tnext = 86.37297225697601
+failure = 0
+
+It's time for event in PROCESS, time = 86.37297225697601
+CREATE state = 0 quantity = 39 tnext = 87.26297107870188
+PROCESS state = 0 quantity = 39 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 87.26297107870188
+CREATE state = 0 quantity = 40 tnext = 98.84004640530874
+PROCESS state = 1 quantity = 39 tnext = 87.83397362993021
+failure = 0
+
+It's time for event in PROCESS, time = 87.83397362993021
+CREATE state = 0 quantity = 40 tnext = 98.84004640530874
+PROCESS state = 0 quantity = 40 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 98.84004640530874
+CREATE state = 0 quantity = 41 tnext = 99.48574250177327
+PROCESS state = 1 quantity = 40 tnext = 99.53984976842509
+failure = 0
+
+It's time for event in CREATE, time = 99.48574250177327
+CREATE state = 0 quantity = 42 tnext = 99.9893566818176
+PROCESS state = 1 quantity = 40 tnext = 99.53984976842509
+failure = 0
+
+It's time for event in PROCESS, time = 99.53984976842509
+CREATE state = 0 quantity = 42 tnext = 99.9893566818176
+PROCESS state = 1 quantity = 41 tnext = 100.22758886447217
+failure = 0
+
+It's time for event in CREATE, time = 99.9893566818176
+CREATE state = 0 quantity = 43 tnext = 100.23161630296958
+PROCESS state = 1 quantity = 41 tnext = 100.22758886447217
+failure = 0
+
+It's time for event in PROCESS, time = 100.22758886447217
+CREATE state = 0 quantity = 43 tnext = 100.23161630296958
+PROCESS state = 1 quantity = 42 tnext = 100.56141293378803
+failure = 0
+
+It's time for event in CREATE, time = 100.23161630296958
+CREATE state = 0 quantity = 44 tnext = 103.67218173360989
+PROCESS state = 1 quantity = 42 tnext = 100.56141293378803
+failure = 0
+
+It's time for event in PROCESS, time = 100.56141293378803
+CREATE state = 0 quantity = 44 tnext = 103.67218173360989
+PROCESS state = 1 quantity = 43 tnext = 104.41340444783523
+failure = 0
+
+It's time for event in CREATE, time = 103.67218173360989
+CREATE state = 0 quantity = 45 tnext = 104.4496113713115
+PROCESS state = 1 quantity = 43 tnext = 104.41340444783523
+failure = 0
+
+It's time for event in PROCESS, time = 104.41340444783523
+CREATE state = 0 quantity = 45 tnext = 104.4496113713115
+PROCESS state = 1 quantity = 44 tnext = 106.04213968150134
+failure = 0
+
+It's time for event in CREATE, time = 104.4496113713115
+CREATE state = 0 quantity = 46 tnext = 104.81957679309738
+PROCESS state = 1 quantity = 44 tnext = 106.04213968150134
+failure = 0
+
+It's time for event in CREATE, time = 104.81957679309738
+CREATE state = 0 quantity = 47 tnext = 107.8240761167631
+PROCESS state = 1 quantity = 44 tnext = 106.04213968150134
+failure = 0
+
+It's time for event in PROCESS, time = 106.04213968150134
+CREATE state = 0 quantity = 47 tnext = 107.8240761167631
+PROCESS state = 1 quantity = 45 tnext = 106.60598811460233
+failure = 0
+
+It's time for event in PROCESS, time = 106.60598811460233
+CREATE state = 0 quantity = 47 tnext = 107.8240761167631
+PROCESS state = 1 quantity = 46 tnext = 107.23857476618034
+failure = 0
+
+It's time for event in PROCESS, time = 107.23857476618034
+CREATE state = 0 quantity = 47 tnext = 107.8240761167631
+PROCESS state = 0 quantity = 47 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 107.8240761167631
+CREATE state = 0 quantity = 48 tnext = 109.13065594894245
+PROCESS state = 1 quantity = 47 tnext = 110.28869722808119
+failure = 0
+
+It's time for event in CREATE, time = 109.13065594894245
+CREATE state = 0 quantity = 49 tnext = 109.15909981110893
+PROCESS state = 1 quantity = 47 tnext = 110.28869722808119
+failure = 0
+
+It's time for event in CREATE, time = 109.15909981110893
+CREATE state = 0 quantity = 50 tnext = 109.42263290567686
+PROCESS state = 1 quantity = 47 tnext = 110.28869722808119
+failure = 0
+
+It's time for event in CREATE, time = 109.42263290567686
+CREATE state = 0 quantity = 51 tnext = 115.64728038297886
+PROCESS state = 1 quantity = 47 tnext = 110.28869722808119
+failure = 0
+
+It's time for event in PROCESS, time = 110.28869722808119
+CREATE state = 0 quantity = 51 tnext = 115.64728038297886
+PROCESS state = 1 quantity = 48 tnext = 110.58298297371545
+failure = 0
+
+It's time for event in PROCESS, time = 110.58298297371545
+CREATE state = 0 quantity = 51 tnext = 115.64728038297886
+PROCESS state = 1 quantity = 49 tnext = 111.90513546089437
+failure = 0
+
+It's time for event in PROCESS, time = 111.90513546089437
+CREATE state = 0 quantity = 51 tnext = 115.64728038297886
+PROCESS state = 1 quantity = 50 tnext = 114.16819623133082
+failure = 0
+
+It's time for event in PROCESS, time = 114.16819623133082
+CREATE state = 0 quantity = 51 tnext = 115.64728038297886
+PROCESS state = 0 quantity = 51 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 115.64728038297886
+CREATE state = 0 quantity = 52 tnext = 119.67291441586363
+PROCESS state = 1 quantity = 51 tnext = 115.97730460676787
+failure = 0
+
+It's time for event in PROCESS, time = 115.97730460676787
+CREATE state = 0 quantity = 52 tnext = 119.67291441586363
+PROCESS state = 0 quantity = 52 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 119.67291441586363
+CREATE state = 0 quantity = 53 tnext = 120.82766014173603
+PROCESS state = 1 quantity = 52 tnext = 120.03248489416076
+failure = 0
+
+It's time for event in PROCESS, time = 120.03248489416076
+CREATE state = 0 quantity = 53 tnext = 120.82766014173603
+PROCESS state = 0 quantity = 53 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 120.82766014173603
+CREATE state = 0 quantity = 54 tnext = 123.56764740927076
+PROCESS state = 1 quantity = 53 tnext = 122.1179057613015
+failure = 0
+
+It's time for event in PROCESS, time = 122.1179057613015
+CREATE state = 0 quantity = 54 tnext = 123.56764740927076
+PROCESS state = 0 quantity = 54 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 123.56764740927076
+CREATE state = 0 quantity = 55 tnext = 124.03730476973199
+PROCESS state = 1 quantity = 54 tnext = 124.83391746310865
+failure = 0
+
+It's time for event in CREATE, time = 124.03730476973199
+CREATE state = 0 quantity = 56 tnext = 124.31716453258268
+PROCESS state = 1 quantity = 54 tnext = 124.83391746310865
+failure = 0
+
+It's time for event in CREATE, time = 124.31716453258268
+CREATE state = 0 quantity = 57 tnext = 124.87860944808673
+PROCESS state = 1 quantity = 54 tnext = 124.83391746310865
+failure = 0
+
+It's time for event in PROCESS, time = 124.83391746310865
+CREATE state = 0 quantity = 57 tnext = 124.87860944808673
+PROCESS state = 1 quantity = 55 tnext = 125.55728807689712
+failure = 0
+
+It's time for event in CREATE, time = 124.87860944808673
+CREATE state = 0 quantity = 58 tnext = 127.10622544618613
+PROCESS state = 1 quantity = 55 tnext = 125.55728807689712
+failure = 0
+
+It's time for event in PROCESS, time = 125.55728807689712
+CREATE state = 0 quantity = 58 tnext = 127.10622544618613
+PROCESS state = 1 quantity = 56 tnext = 125.99015719949588
+failure = 0
+
+It's time for event in PROCESS, time = 125.99015719949588
+CREATE state = 0 quantity = 58 tnext = 127.10622544618613
+PROCESS state = 1 quantity = 57 tnext = 126.45910843568088
+failure = 0
+
+It's time for event in PROCESS, time = 126.45910843568088
+CREATE state = 0 quantity = 58 tnext = 127.10622544618613
+PROCESS state = 0 quantity = 58 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 127.10622544618613
+CREATE state = 0 quantity = 59 tnext = 127.80527438155708
+PROCESS state = 1 quantity = 58 tnext = 128.8702159024433
+failure = 0
+
+It's time for event in CREATE, time = 127.80527438155708
+CREATE state = 0 quantity = 60 tnext = 131.12255888335955
+PROCESS state = 1 quantity = 58 tnext = 128.8702159024433
+failure = 0
+
+It's time for event in PROCESS, time = 128.8702159024433
+CREATE state = 0 quantity = 60 tnext = 131.12255888335955
+PROCESS state = 1 quantity = 59 tnext = 129.68158616673279
+failure = 0
+
+It's time for event in PROCESS, time = 129.68158616673279
+CREATE state = 0 quantity = 60 tnext = 131.12255888335955
+PROCESS state = 0 quantity = 60 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 131.12255888335955
+CREATE state = 0 quantity = 61 tnext = 133.7720528872304
+PROCESS state = 1 quantity = 60 tnext = 131.21140177682904
+failure = 0
+
+It's time for event in PROCESS, time = 131.21140177682904
+CREATE state = 0 quantity = 61 tnext = 133.7720528872304
+PROCESS state = 0 quantity = 61 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 133.7720528872304
+CREATE state = 0 quantity = 62 tnext = 139.38928310516283
+PROCESS state = 1 quantity = 61 tnext = 134.09903339822606
+failure = 0
+
+It's time for event in PROCESS, time = 134.09903339822606
+CREATE state = 0 quantity = 62 tnext = 139.38928310516283
+PROCESS state = 0 quantity = 62 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 139.38928310516283
+CREATE state = 0 quantity = 63 tnext = 142.83066823381378
+PROCESS state = 1 quantity = 62 tnext = 140.94930105785159
+failure = 0
+
+It's time for event in PROCESS, time = 140.94930105785159
+CREATE state = 0 quantity = 63 tnext = 142.83066823381378
+PROCESS state = 0 quantity = 63 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 142.83066823381378
+CREATE state = 0 quantity = 64 tnext = 145.05847720631226
+PROCESS state = 1 quantity = 63 tnext = 142.97513068202957
+failure = 0
+
+It's time for event in PROCESS, time = 142.97513068202957
+CREATE state = 0 quantity = 64 tnext = 145.05847720631226
+PROCESS state = 0 quantity = 64 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 145.05847720631226
+CREATE state = 0 quantity = 65 tnext = 146.22148845737502
+PROCESS state = 1 quantity = 64 tnext = 146.89165965547556
+failure = 0
+
+It's time for event in CREATE, time = 146.22148845737502
+CREATE state = 0 quantity = 66 tnext = 148.40294498055314
+PROCESS state = 1 quantity = 64 tnext = 146.89165965547556
+failure = 0
+
+It's time for event in PROCESS, time = 146.89165965547556
+CREATE state = 0 quantity = 66 tnext = 148.40294498055314
+PROCESS state = 1 quantity = 65 tnext = 150.65899546644258
+failure = 0
+
+It's time for event in CREATE, time = 148.40294498055314
+CREATE state = 0 quantity = 67 tnext = 151.19742966293836
+PROCESS state = 1 quantity = 65 tnext = 150.65899546644258
+failure = 0
+
+It's time for event in PROCESS, time = 150.65899546644258
+CREATE state = 0 quantity = 67 tnext = 151.19742966293836
+PROCESS state = 1 quantity = 66 tnext = 150.87665806147098
+failure = 0
+
+It's time for event in PROCESS, time = 150.87665806147098
+CREATE state = 0 quantity = 67 tnext = 151.19742966293836
+PROCESS state = 0 quantity = 67 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 151.19742966293836
+CREATE state = 0 quantity = 68 tnext = 155.36790440533719
+PROCESS state = 1 quantity = 67 tnext = 151.66148146073806
+failure = 0
+
+It's time for event in PROCESS, time = 151.66148146073806
+CREATE state = 0 quantity = 68 tnext = 155.36790440533719
+PROCESS state = 0 quantity = 68 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 155.36790440533719
+CREATE state = 0 quantity = 69 tnext = 161.351303748426
+PROCESS state = 1 quantity = 68 tnext = 155.67539221598366
+failure = 0
+
+It's time for event in PROCESS, time = 155.67539221598366
+CREATE state = 0 quantity = 69 tnext = 161.351303748426
+PROCESS state = 0 quantity = 69 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 161.351303748426
+CREATE state = 0 quantity = 70 tnext = 161.77750319986723
+PROCESS state = 1 quantity = 69 tnext = 161.42808799385523
+failure = 0
+
+It's time for event in PROCESS, time = 161.42808799385523
+CREATE state = 0 quantity = 70 tnext = 161.77750319986723
+PROCESS state = 0 quantity = 70 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 161.77750319986723
+CREATE state = 0 quantity = 71 tnext = 162.20666933299282
+PROCESS state = 1 quantity = 70 tnext = 162.70545182788928
+failure = 0
+
+It's time for event in CREATE, time = 162.20666933299282
+CREATE state = 0 quantity = 72 tnext = 165.45085353967661
+PROCESS state = 1 quantity = 70 tnext = 162.70545182788928
+failure = 0
+
+It's time for event in PROCESS, time = 162.70545182788928
+CREATE state = 0 quantity = 72 tnext = 165.45085353967661
+PROCESS state = 1 quantity = 71 tnext = 163.3215827894506
+failure = 0
+
+It's time for event in PROCESS, time = 163.3215827894506
+CREATE state = 0 quantity = 72 tnext = 165.45085353967661
+PROCESS state = 0 quantity = 72 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 165.45085353967661
+CREATE state = 0 quantity = 73 tnext = 167.00261946057395
+PROCESS state = 1 quantity = 72 tnext = 166.08742974532802
+failure = 0
+
+It's time for event in PROCESS, time = 166.08742974532802
+CREATE state = 0 quantity = 73 tnext = 167.00261946057395
+PROCESS state = 0 quantity = 73 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 167.00261946057395
+CREATE state = 0 quantity = 74 tnext = 171.02130995966337
+PROCESS state = 1 quantity = 73 tnext = 167.85860561925938
+failure = 0
+
+It's time for event in PROCESS, time = 167.85860561925938
+CREATE state = 0 quantity = 74 tnext = 171.02130995966337
+PROCESS state = 0 quantity = 74 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 171.02130995966337
+CREATE state = 0 quantity = 75 tnext = 171.1612494736232
+PROCESS state = 1 quantity = 74 tnext = 173.7090537124067
+failure = 0
+
+It's time for event in CREATE, time = 171.1612494736232
+CREATE state = 0 quantity = 76 tnext = 173.34458009005945
+PROCESS state = 1 quantity = 74 tnext = 173.7090537124067
+failure = 0
+
+It's time for event in CREATE, time = 173.34458009005945
+CREATE state = 0 quantity = 77 tnext = 177.0263084078256
+PROCESS state = 1 quantity = 74 tnext = 173.7090537124067
+failure = 0
+
+It's time for event in PROCESS, time = 173.7090537124067
+CREATE state = 0 quantity = 77 tnext = 177.0263084078256
+PROCESS state = 1 quantity = 75 tnext = 173.83682732451044
+failure = 0
+
+It's time for event in PROCESS, time = 173.83682732451044
+CREATE state = 0 quantity = 77 tnext = 177.0263084078256
+PROCESS state = 1 quantity = 76 tnext = 174.6176789060842
+failure = 0
+
+It's time for event in PROCESS, time = 174.6176789060842
+CREATE state = 0 quantity = 77 tnext = 177.0263084078256
+PROCESS state = 0 quantity = 77 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 177.0263084078256
+CREATE state = 0 quantity = 78 tnext = 184.42933327131186
+PROCESS state = 1 quantity = 77 tnext = 177.52890172496112
+failure = 0
+
+It's time for event in PROCESS, time = 177.52890172496112
+CREATE state = 0 quantity = 78 tnext = 184.42933327131186
+PROCESS state = 0 quantity = 78 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 184.42933327131186
+CREATE state = 0 quantity = 79 tnext = 186.56700101349207
+PROCESS state = 1 quantity = 78 tnext = 187.15421610263198
+failure = 0
+
+It's time for event in CREATE, time = 186.56700101349207
+CREATE state = 0 quantity = 80 tnext = 189.3152051874344
+PROCESS state = 1 quantity = 78 tnext = 187.15421610263198
+failure = 0
+
+It's time for event in PROCESS, time = 187.15421610263198
+CREATE state = 0 quantity = 80 tnext = 189.3152051874344
+PROCESS state = 1 quantity = 79 tnext = 188.019553106617
+failure = 0
+
+It's time for event in PROCESS, time = 188.019553106617
+CREATE state = 0 quantity = 80 tnext = 189.3152051874344
+PROCESS state = 0 quantity = 80 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 189.3152051874344
+CREATE state = 0 quantity = 81 tnext = 189.54801367091792
+PROCESS state = 1 quantity = 80 tnext = 189.49378283259728
+failure = 0
+
+It's time for event in PROCESS, time = 189.49378283259728
+CREATE state = 0 quantity = 81 tnext = 189.54801367091792
+PROCESS state = 0 quantity = 81 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 189.54801367091792
+CREATE state = 0 quantity = 82 tnext = 190.47205044814405
+PROCESS state = 1 quantity = 81 tnext = 189.82750415397422
+failure = 0
+
+It's time for event in PROCESS, time = 189.82750415397422
+CREATE state = 0 quantity = 82 tnext = 190.47205044814405
+PROCESS state = 0 quantity = 82 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 190.47205044814405
+CREATE state = 0 quantity = 83 tnext = 194.99198551999376
+PROCESS state = 1 quantity = 82 tnext = 190.6675424866658
+failure = 0
+
+It's time for event in PROCESS, time = 190.6675424866658
+CREATE state = 0 quantity = 83 tnext = 194.99198551999376
+PROCESS state = 0 quantity = 83 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 194.99198551999376
+CREATE state = 0 quantity = 84 tnext = 199.4089190920528
+PROCESS state = 1 quantity = 83 tnext = 195.2716278735002
+failure = 0
+
+It's time for event in PROCESS, time = 195.2716278735002
+CREATE state = 0 quantity = 84 tnext = 199.4089190920528
+PROCESS state = 0 quantity = 84 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 199.4089190920528
+CREATE state = 0 quantity = 85 tnext = 202.90330241871646
+PROCESS state = 1 quantity = 84 tnext = 200.02539843681043
+failure = 0
+
+It's time for event in PROCESS, time = 200.02539843681043
+CREATE state = 0 quantity = 85 tnext = 202.90330241871646
+PROCESS state = 0 quantity = 85 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 202.90330241871646
+CREATE state = 0 quantity = 86 tnext = 203.91411444470003
+PROCESS state = 1 quantity = 85 tnext = 204.7342042158364
+failure = 0
+
+It's time for event in CREATE, time = 203.91411444470003
+CREATE state = 0 quantity = 87 tnext = 204.14664757178642
+PROCESS state = 1 quantity = 85 tnext = 204.7342042158364
+failure = 0
+
+It's time for event in CREATE, time = 204.14664757178642
+CREATE state = 0 quantity = 88 tnext = 206.0824102875232
+PROCESS state = 1 quantity = 85 tnext = 204.7342042158364
+failure = 0
+
+It's time for event in PROCESS, time = 204.7342042158364
+CREATE state = 0 quantity = 88 tnext = 206.0824102875232
+PROCESS state = 1 quantity = 86 tnext = 205.56080225717366
+failure = 0
+
+It's time for event in PROCESS, time = 205.56080225717366
+CREATE state = 0 quantity = 88 tnext = 206.0824102875232
+PROCESS state = 1 quantity = 87 tnext = 206.5523297560331
+failure = 0
+
+It's time for event in CREATE, time = 206.0824102875232
+CREATE state = 0 quantity = 89 tnext = 207.1628887013755
+PROCESS state = 1 quantity = 87 tnext = 206.5523297560331
+failure = 0
+
+It's time for event in PROCESS, time = 206.5523297560331
+CREATE state = 0 quantity = 89 tnext = 207.1628887013755
+PROCESS state = 1 quantity = 88 tnext = 207.3500697483816
+failure = 0
+
+It's time for event in CREATE, time = 207.1628887013755
+CREATE state = 0 quantity = 90 tnext = 211.54957515030117
+PROCESS state = 1 quantity = 88 tnext = 207.3500697483816
+failure = 0
+
+It's time for event in PROCESS, time = 207.3500697483816
+CREATE state = 0 quantity = 90 tnext = 211.54957515030117
+PROCESS state = 1 quantity = 89 tnext = 207.5082984515392
+failure = 0
+
+It's time for event in PROCESS, time = 207.5082984515392
+CREATE state = 0 quantity = 90 tnext = 211.54957515030117
+PROCESS state = 0 quantity = 90 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 211.54957515030117
+CREATE state = 0 quantity = 91 tnext = 213.38600878226455
+PROCESS state = 1 quantity = 90 tnext = 212.76478840400705
+failure = 0
+
+It's time for event in PROCESS, time = 212.76478840400705
+CREATE state = 0 quantity = 91 tnext = 213.38600878226455
+PROCESS state = 0 quantity = 91 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 213.38600878226455
+CREATE state = 0 quantity = 92 tnext = 215.40234486609063
+PROCESS state = 1 quantity = 91 tnext = 213.85004824063634
+failure = 0
+
+It's time for event in PROCESS, time = 213.85004824063634
+CREATE state = 0 quantity = 92 tnext = 215.40234486609063
+PROCESS state = 0 quantity = 92 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 215.40234486609063
+CREATE state = 0 quantity = 93 tnext = 215.72302194607983
+PROCESS state = 1 quantity = 92 tnext = 215.48190794397559
+failure = 0
+
+It's time for event in PROCESS, time = 215.48190794397559
+CREATE state = 0 quantity = 93 tnext = 215.72302194607983
+PROCESS state = 0 quantity = 93 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 215.72302194607983
+CREATE state = 0 quantity = 94 tnext = 218.04440305387868
+PROCESS state = 1 quantity = 93 tnext = 215.81112721699986
+failure = 0
+
+It's time for event in PROCESS, time = 215.81112721699986
+CREATE state = 0 quantity = 94 tnext = 218.04440305387868
+PROCESS state = 0 quantity = 94 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 218.04440305387868
+CREATE state = 0 quantity = 95 tnext = 218.63388837421888
+PROCESS state = 1 quantity = 94 tnext = 218.91569717683618
+failure = 0
+
+It's time for event in CREATE, time = 218.63388837421888
+CREATE state = 0 quantity = 96 tnext = 221.11476439852797
+PROCESS state = 1 quantity = 94 tnext = 218.91569717683618
+failure = 0
+
+It's time for event in PROCESS, time = 218.91569717683618
+CREATE state = 0 quantity = 96 tnext = 221.11476439852797
+PROCESS state = 1 quantity = 95 tnext = 219.27722052498254
+failure = 0
+
+It's time for event in PROCESS, time = 219.27722052498254
+CREATE state = 0 quantity = 96 tnext = 221.11476439852797
+PROCESS state = 0 quantity = 96 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 221.11476439852797
+CREATE state = 0 quantity = 97 tnext = 222.75847439154694
+PROCESS state = 1 quantity = 96 tnext = 222.44668510884452
+failure = 0
+
+It's time for event in PROCESS, time = 222.44668510884452
+CREATE state = 0 quantity = 97 tnext = 222.75847439154694
+PROCESS state = 0 quantity = 97 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 222.75847439154694
+CREATE state = 0 quantity = 98 tnext = 228.02881926270132
+PROCESS state = 1 quantity = 97 tnext = 225.242746574487
+failure = 0
+
+It's time for event in PROCESS, time = 225.242746574487
+CREATE state = 0 quantity = 98 tnext = 228.02881926270132
+PROCESS state = 0 quantity = 98 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 228.02881926270132
+CREATE state = 0 quantity = 99 tnext = 228.2202883320914
+PROCESS state = 1 quantity = 98 tnext = 230.1547368752367
+failure = 0
+
+It's time for event in CREATE, time = 228.2202883320914
+CREATE state = 0 quantity = 100 tnext = 230.11731368259194
+PROCESS state = 1 quantity = 98 tnext = 230.1547368752367
+failure = 0
+
+It's time for event in CREATE, time = 230.11731368259194
+CREATE state = 0 quantity = 101 tnext = 230.34952878480487
+PROCESS state = 1 quantity = 98 tnext = 230.1547368752367
+failure = 0
+
+It's time for event in PROCESS, time = 230.1547368752367
+CREATE state = 0 quantity = 101 tnext = 230.34952878480487
+PROCESS state = 1 quantity = 99 tnext = 231.8703964736829
+failure = 0
+
+It's time for event in CREATE, time = 230.34952878480487
+CREATE state = 0 quantity = 102 tnext = 231.95356406686685
+PROCESS state = 1 quantity = 99 tnext = 231.8703964736829
+failure = 0
+
+It's time for event in PROCESS, time = 231.8703964736829
+CREATE state = 0 quantity = 102 tnext = 231.95356406686685
+PROCESS state = 1 quantity = 100 tnext = 231.94922002293205
+failure = 0
+
+It's time for event in PROCESS, time = 231.94922002293205
+CREATE state = 0 quantity = 102 tnext = 231.95356406686685
+PROCESS state = 1 quantity = 101 tnext = 232.24531301054168
+failure = 0
+
+It's time for event in CREATE, time = 231.95356406686685
+CREATE state = 0 quantity = 103 tnext = 233.01389733402087
+PROCESS state = 1 quantity = 101 tnext = 232.24531301054168
+failure = 0
+
+It's time for event in PROCESS, time = 232.24531301054168
+CREATE state = 0 quantity = 103 tnext = 233.01389733402087
+PROCESS state = 1 quantity = 102 tnext = 232.37460698990006
+failure = 0
+
+It's time for event in PROCESS, time = 232.37460698990006
+CREATE state = 0 quantity = 103 tnext = 233.01389733402087
+PROCESS state = 0 quantity = 103 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 233.01389733402087
+CREATE state = 0 quantity = 104 tnext = 234.00221259630774
+PROCESS state = 1 quantity = 103 tnext = 233.95676938387857
+failure = 0
+
+It's time for event in PROCESS, time = 233.95676938387857
+CREATE state = 0 quantity = 104 tnext = 234.00221259630774
+PROCESS state = 0 quantity = 104 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 234.00221259630774
+CREATE state = 0 quantity = 105 tnext = 234.66921487085486
+PROCESS state = 1 quantity = 104 tnext = 234.5392928922332
+failure = 0
+
+It's time for event in PROCESS, time = 234.5392928922332
+CREATE state = 0 quantity = 105 tnext = 234.66921487085486
+PROCESS state = 0 quantity = 105 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 234.66921487085486
+CREATE state = 0 quantity = 106 tnext = 235.7703360533916
+PROCESS state = 1 quantity = 105 tnext = 235.17426988850607
+failure = 0
+
+It's time for event in PROCESS, time = 235.17426988850607
+CREATE state = 0 quantity = 106 tnext = 235.7703360533916
+PROCESS state = 0 quantity = 106 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 235.7703360533916
+CREATE state = 0 quantity = 107 tnext = 243.7023206382366
+PROCESS state = 1 quantity = 106 tnext = 236.95328042954
+failure = 0
+
+It's time for event in PROCESS, time = 236.95328042954
+CREATE state = 0 quantity = 107 tnext = 243.7023206382366
+PROCESS state = 0 quantity = 107 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 243.7023206382366
+CREATE state = 0 quantity = 108 tnext = 249.443315967209
+PROCESS state = 1 quantity = 107 tnext = 245.08964684365637
+failure = 0
+
+It's time for event in PROCESS, time = 245.08964684365637
+CREATE state = 0 quantity = 108 tnext = 249.443315967209
+PROCESS state = 0 quantity = 108 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 249.443315967209
+CREATE state = 0 quantity = 109 tnext = 249.6061104644637
+PROCESS state = 1 quantity = 108 tnext = 249.6139469902516
+failure = 0
+
+It's time for event in CREATE, time = 249.6061104644637
+CREATE state = 0 quantity = 110 tnext = 251.236573292019
+PROCESS state = 1 quantity = 108 tnext = 249.6139469902516
+failure = 0
+
+It's time for event in PROCESS, time = 249.6139469902516
+CREATE state = 0 quantity = 110 tnext = 251.236573292019
+PROCESS state = 1 quantity = 109 tnext = 250.14447136145378
+failure = 0
+
+It's time for event in PROCESS, time = 250.14447136145378
+CREATE state = 0 quantity = 110 tnext = 251.236573292019
+PROCESS state = 0 quantity = 110 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 251.236573292019
+CREATE state = 0 quantity = 111 tnext = 252.2518153998356
+PROCESS state = 1 quantity = 110 tnext = 251.25712038292266
+failure = 0
+
+It's time for event in PROCESS, time = 251.25712038292266
+CREATE state = 0 quantity = 111 tnext = 252.2518153998356
+PROCESS state = 0 quantity = 111 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 252.2518153998356
+CREATE state = 0 quantity = 112 tnext = 252.527430798579
+PROCESS state = 1 quantity = 111 tnext = 252.3699253912817
+failure = 0
+
+It's time for event in PROCESS, time = 252.3699253912817
+CREATE state = 0 quantity = 112 tnext = 252.527430798579
+PROCESS state = 0 quantity = 112 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 252.527430798579
+CREATE state = 0 quantity = 113 tnext = 253.0810696130373
+PROCESS state = 1 quantity = 112 tnext = 252.6853434603179
+failure = 0
+
+It's time for event in PROCESS, time = 252.6853434603179
+CREATE state = 0 quantity = 113 tnext = 253.0810696130373
+PROCESS state = 0 quantity = 113 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 253.0810696130373
+CREATE state = 0 quantity = 114 tnext = 253.08781972274085
+PROCESS state = 1 quantity = 113 tnext = 253.34087796027526
+failure = 0
+
+It's time for event in CREATE, time = 253.08781972274085
+CREATE state = 0 quantity = 115 tnext = 254.79703142507978
+PROCESS state = 1 quantity = 113 tnext = 253.34087796027526
+failure = 0
+
+It's time for event in PROCESS, time = 253.34087796027526
+CREATE state = 0 quantity = 115 tnext = 254.79703142507978
+PROCESS state = 1 quantity = 114 tnext = 253.689404055077
+failure = 0
+
+It's time for event in PROCESS, time = 253.689404055077
+CREATE state = 0 quantity = 115 tnext = 254.79703142507978
+PROCESS state = 0 quantity = 115 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 254.79703142507978
+CREATE state = 0 quantity = 116 tnext = 260.4943320291722
+PROCESS state = 1 quantity = 115 tnext = 255.55289194833279
+failure = 0
+
+It's time for event in PROCESS, time = 255.55289194833279
+CREATE state = 0 quantity = 116 tnext = 260.4943320291722
+PROCESS state = 0 quantity = 116 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 260.4943320291722
+CREATE state = 0 quantity = 117 tnext = 262.9884349515231
+PROCESS state = 1 quantity = 116 tnext = 260.717412253221
+failure = 0
+
+It's time for event in PROCESS, time = 260.717412253221
+CREATE state = 0 quantity = 117 tnext = 262.9884349515231
+PROCESS state = 0 quantity = 117 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 262.9884349515231
+CREATE state = 0 quantity = 118 tnext = 263.0659462214878
+PROCESS state = 1 quantity = 117 tnext = 263.9521852284928
+failure = 0
+
+It's time for event in CREATE, time = 263.0659462214878
+CREATE state = 0 quantity = 119 tnext = 274.0097655006815
+PROCESS state = 1 quantity = 117 tnext = 263.9521852284928
+failure = 0
+
+It's time for event in PROCESS, time = 263.9521852284928
+CREATE state = 0 quantity = 119 tnext = 274.0097655006815
+PROCESS state = 1 quantity = 118 tnext = 266.58159282268605
+failure = 0
+
+It's time for event in PROCESS, time = 266.58159282268605
+CREATE state = 0 quantity = 119 tnext = 274.0097655006815
+PROCESS state = 0 quantity = 119 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 274.0097655006815
+CREATE state = 0 quantity = 120 tnext = 274.3168929740851
+PROCESS state = 1 quantity = 119 tnext = 274.1593334840981
+failure = 0
+
+It's time for event in PROCESS, time = 274.1593334840981
+CREATE state = 0 quantity = 120 tnext = 274.3168929740851
+PROCESS state = 0 quantity = 120 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 274.3168929740851
+CREATE state = 0 quantity = 121 tnext = 274.79510041304445
+PROCESS state = 1 quantity = 120 tnext = 274.6697753323993
+failure = 0
+
+It's time for event in PROCESS, time = 274.6697753323993
+CREATE state = 0 quantity = 121 tnext = 274.79510041304445
+PROCESS state = 0 quantity = 121 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 274.79510041304445
+CREATE state = 0 quantity = 122 tnext = 275.8146190618813
+PROCESS state = 1 quantity = 121 tnext = 276.4314072556861
+failure = 0
+
+It's time for event in CREATE, time = 275.8146190618813
+CREATE state = 0 quantity = 123 tnext = 276.20276285823087
+PROCESS state = 1 quantity = 121 tnext = 276.4314072556861
+failure = 0
+
+It's time for event in CREATE, time = 276.20276285823087
+CREATE state = 0 quantity = 124 tnext = 278.0399576970594
+PROCESS state = 1 quantity = 121 tnext = 276.4314072556861
+failure = 0
+
+It's time for event in PROCESS, time = 276.4314072556861
+CREATE state = 0 quantity = 124 tnext = 278.0399576970594
+PROCESS state = 1 quantity = 122 tnext = 276.9721035882643
+failure = 0
+
+It's time for event in PROCESS, time = 276.9721035882643
+CREATE state = 0 quantity = 124 tnext = 278.0399576970594
+PROCESS state = 1 quantity = 123 tnext = 279.32399492195987
+failure = 0
+
+It's time for event in CREATE, time = 278.0399576970594
+CREATE state = 0 quantity = 125 tnext = 281.4466991166668
+PROCESS state = 1 quantity = 123 tnext = 279.32399492195987
+failure = 0
+
+It's time for event in PROCESS, time = 279.32399492195987
+CREATE state = 0 quantity = 125 tnext = 281.4466991166668
+PROCESS state = 1 quantity = 124 tnext = 279.78278206189424
+failure = 0
+
+It's time for event in PROCESS, time = 279.78278206189424
+CREATE state = 0 quantity = 125 tnext = 281.4466991166668
+PROCESS state = 0 quantity = 125 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 281.4466991166668
+CREATE state = 0 quantity = 126 tnext = 282.3802116464781
+PROCESS state = 1 quantity = 125 tnext = 281.60347547567864
+failure = 0
+
+It's time for event in PROCESS, time = 281.60347547567864
+CREATE state = 0 quantity = 126 tnext = 282.3802116464781
+PROCESS state = 0 quantity = 126 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 282.3802116464781
+CREATE state = 0 quantity = 127 tnext = 283.6902913492937
+PROCESS state = 1 quantity = 126 tnext = 283.16382163119397
+failure = 0
+
+It's time for event in PROCESS, time = 283.16382163119397
+CREATE state = 0 quantity = 127 tnext = 283.6902913492937
+PROCESS state = 0 quantity = 127 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 283.6902913492937
+CREATE state = 0 quantity = 128 tnext = 289.67620839118575
+PROCESS state = 1 quantity = 127 tnext = 284.37721918939616
+failure = 0
+
+It's time for event in PROCESS, time = 284.37721918939616
+CREATE state = 0 quantity = 128 tnext = 289.67620839118575
+PROCESS state = 0 quantity = 128 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 289.67620839118575
+CREATE state = 0 quantity = 129 tnext = 292.51849523692084
+PROCESS state = 1 quantity = 128 tnext = 289.85744654666286
+failure = 0
+
+It's time for event in PROCESS, time = 289.85744654666286
+CREATE state = 0 quantity = 129 tnext = 292.51849523692084
+PROCESS state = 0 quantity = 129 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 292.51849523692084
+CREATE state = 0 quantity = 130 tnext = 293.85017686909356
+PROCESS state = 1 quantity = 129 tnext = 292.5919911523554
+failure = 0
+
+It's time for event in PROCESS, time = 292.5919911523554
+CREATE state = 0 quantity = 130 tnext = 293.85017686909356
+PROCESS state = 0 quantity = 130 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 293.85017686909356
+CREATE state = 0 quantity = 131 tnext = 294.3598453746769
+PROCESS state = 1 quantity = 130 tnext = 294.42875485802807
+failure = 0
+
+It's time for event in CREATE, time = 294.3598453746769
+CREATE state = 0 quantity = 132 tnext = 302.5545325135574
+PROCESS state = 1 quantity = 130 tnext = 294.42875485802807
+failure = 0
+
+It's time for event in PROCESS, time = 294.42875485802807
+CREATE state = 0 quantity = 132 tnext = 302.5545325135574
+PROCESS state = 1 quantity = 131 tnext = 294.47784016158454
+failure = 0
+
+It's time for event in PROCESS, time = 294.47784016158454
+CREATE state = 0 quantity = 132 tnext = 302.5545325135574
+PROCESS state = 0 quantity = 132 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 302.5545325135574
+CREATE state = 0 quantity = 133 tnext = 305.2589057853363
+PROCESS state = 1 quantity = 132 tnext = 307.0508953998972
+failure = 0
+
+It's time for event in CREATE, time = 305.2589057853363
+CREATE state = 0 quantity = 134 tnext = 308.3826457274102
+PROCESS state = 1 quantity = 132 tnext = 307.0508953998972
+failure = 0
+
+It's time for event in PROCESS, time = 307.0508953998972
+CREATE state = 0 quantity = 134 tnext = 308.3826457274102
+PROCESS state = 1 quantity = 133 tnext = 307.34408554991586
+failure = 0
+
+It's time for event in PROCESS, time = 307.34408554991586
+CREATE state = 0 quantity = 134 tnext = 308.3826457274102
+PROCESS state = 0 quantity = 134 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 308.3826457274102
+CREATE state = 0 quantity = 135 tnext = 311.0141229334022
+PROCESS state = 1 quantity = 134 tnext = 308.4782461591907
+failure = 0
+
+It's time for event in PROCESS, time = 308.4782461591907
+CREATE state = 0 quantity = 135 tnext = 311.0141229334022
+PROCESS state = 0 quantity = 135 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 311.0141229334022
+CREATE state = 0 quantity = 136 tnext = 313.81500509424075
+PROCESS state = 1 quantity = 135 tnext = 311.16485448121597
+failure = 0
+
+It's time for event in PROCESS, time = 311.16485448121597
+CREATE state = 0 quantity = 136 tnext = 313.81500509424075
+PROCESS state = 0 quantity = 136 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 313.81500509424075
+CREATE state = 0 quantity = 137 tnext = 317.4534050558811
+PROCESS state = 1 quantity = 136 tnext = 315.2308073761149
+failure = 0
+
+It's time for event in PROCESS, time = 315.2308073761149
+CREATE state = 0 quantity = 137 tnext = 317.4534050558811
+PROCESS state = 0 quantity = 137 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 317.4534050558811
+CREATE state = 0 quantity = 138 tnext = 318.6908239888347
+PROCESS state = 1 quantity = 137 tnext = 318.6007810260668
+failure = 0
+
+It's time for event in PROCESS, time = 318.6007810260668
+CREATE state = 0 quantity = 138 tnext = 318.6908239888347
+PROCESS state = 0 quantity = 138 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 318.6908239888347
+CREATE state = 0 quantity = 139 tnext = 321.4646106533808
+PROCESS state = 1 quantity = 138 tnext = 319.98822935062054
+failure = 0
+
+It's time for event in PROCESS, time = 319.98822935062054
+CREATE state = 0 quantity = 139 tnext = 321.4646106533808
+PROCESS state = 0 quantity = 139 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 321.4646106533808
+CREATE state = 0 quantity = 140 tnext = 325.7010763023537
+PROCESS state = 1 quantity = 139 tnext = 321.55472296052136
+failure = 0
+
+It's time for event in PROCESS, time = 321.55472296052136
+CREATE state = 0 quantity = 140 tnext = 325.7010763023537
+PROCESS state = 0 quantity = 140 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 325.7010763023537
+CREATE state = 0 quantity = 141 tnext = 328.33004127407077
+PROCESS state = 1 quantity = 140 tnext = 326.9416233701075
+failure = 0
+
+It's time for event in PROCESS, time = 326.9416233701075
+CREATE state = 0 quantity = 141 tnext = 328.33004127407077
+PROCESS state = 0 quantity = 141 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 328.33004127407077
+CREATE state = 0 quantity = 142 tnext = 328.77668207995754
+PROCESS state = 1 quantity = 141 tnext = 328.4378759676965
+failure = 0
+
+It's time for event in PROCESS, time = 328.4378759676965
+CREATE state = 0 quantity = 142 tnext = 328.77668207995754
+PROCESS state = 0 quantity = 142 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 328.77668207995754
+CREATE state = 0 quantity = 143 tnext = 329.8468780261643
+PROCESS state = 1 quantity = 142 tnext = 329.6681568227257
+failure = 0
+
+It's time for event in PROCESS, time = 329.6681568227257
+CREATE state = 0 quantity = 143 tnext = 329.8468780261643
+PROCESS state = 0 quantity = 143 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 329.8468780261643
+CREATE state = 0 quantity = 144 tnext = 330.0129761189694
+PROCESS state = 1 quantity = 143 tnext = 330.25294390155074
+failure = 0
+
+It's time for event in CREATE, time = 330.0129761189694
+CREATE state = 0 quantity = 145 tnext = 334.0210349128185
+PROCESS state = 1 quantity = 143 tnext = 330.25294390155074
+failure = 0
+
+It's time for event in PROCESS, time = 330.25294390155074
+CREATE state = 0 quantity = 145 tnext = 334.0210349128185
+PROCESS state = 1 quantity = 144 tnext = 331.59257937469613
+failure = 0
+
+It's time for event in PROCESS, time = 331.59257937469613
+CREATE state = 0 quantity = 145 tnext = 334.0210349128185
+PROCESS state = 0 quantity = 145 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 334.0210349128185
+CREATE state = 0 quantity = 146 tnext = 336.1851828177863
+PROCESS state = 1 quantity = 145 tnext = 334.0456785639726
+failure = 0
+
+It's time for event in PROCESS, time = 334.0456785639726
+CREATE state = 0 quantity = 146 tnext = 336.1851828177863
+PROCESS state = 0 quantity = 146 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 336.1851828177863
+CREATE state = 0 quantity = 147 tnext = 338.3170293423912
+PROCESS state = 1 quantity = 146 tnext = 336.40754241960036
+failure = 0
+
+It's time for event in PROCESS, time = 336.40754241960036
+CREATE state = 0 quantity = 147 tnext = 338.3170293423912
+PROCESS state = 0 quantity = 147 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 338.3170293423912
+CREATE state = 0 quantity = 148 tnext = 341.6257268161769
+PROCESS state = 1 quantity = 147 tnext = 339.14082864902986
+failure = 0
+
+It's time for event in PROCESS, time = 339.14082864902986
+CREATE state = 0 quantity = 148 tnext = 341.6257268161769
+PROCESS state = 0 quantity = 148 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 341.6257268161769
+CREATE state = 0 quantity = 149 tnext = 344.703834982878
+PROCESS state = 1 quantity = 148 tnext = 341.7302517637454
+failure = 0
+
+It's time for event in PROCESS, time = 341.7302517637454
+CREATE state = 0 quantity = 149 tnext = 344.703834982878
+PROCESS state = 0 quantity = 149 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 344.703834982878
+CREATE state = 0 quantity = 150 tnext = 349.1519359233853
+PROCESS state = 1 quantity = 149 tnext = 344.98480203081465
+failure = 0
+
+It's time for event in PROCESS, time = 344.98480203081465
+CREATE state = 0 quantity = 150 tnext = 349.1519359233853
+PROCESS state = 0 quantity = 150 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 349.1519359233853
+CREATE state = 0 quantity = 151 tnext = 351.81752855759163
+PROCESS state = 1 quantity = 150 tnext = 349.68389402445524
+failure = 0
+
+It's time for event in PROCESS, time = 349.68389402445524
+CREATE state = 0 quantity = 151 tnext = 351.81752855759163
+PROCESS state = 0 quantity = 151 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 351.81752855759163
+CREATE state = 0 quantity = 152 tnext = 352.2183538592531
+PROCESS state = 1 quantity = 151 tnext = 353.4060773999078
+failure = 0
+
+It's time for event in CREATE, time = 352.2183538592531
+CREATE state = 0 quantity = 153 tnext = 354.77365513963235
+PROCESS state = 1 quantity = 151 tnext = 353.4060773999078
+failure = 0
+
+It's time for event in PROCESS, time = 353.4060773999078
+CREATE state = 0 quantity = 153 tnext = 354.77365513963235
+PROCESS state = 1 quantity = 152 tnext = 353.460907944291
+failure = 0
+
+It's time for event in PROCESS, time = 353.460907944291
+CREATE state = 0 quantity = 153 tnext = 354.77365513963235
+PROCESS state = 0 quantity = 153 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 354.77365513963235
+CREATE state = 0 quantity = 154 tnext = 356.2108838011682
+PROCESS state = 1 quantity = 153 tnext = 355.6352174289344
+failure = 0
+
+It's time for event in PROCESS, time = 355.6352174289344
+CREATE state = 0 quantity = 154 tnext = 356.2108838011682
+PROCESS state = 0 quantity = 154 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 356.2108838011682
+CREATE state = 0 quantity = 155 tnext = 356.9964948428918
+PROCESS state = 1 quantity = 154 tnext = 356.41188141992706
+failure = 0
+
+It's time for event in PROCESS, time = 356.41188141992706
+CREATE state = 0 quantity = 155 tnext = 356.9964948428918
+PROCESS state = 0 quantity = 155 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 356.9964948428918
+CREATE state = 0 quantity = 156 tnext = 357.65355412127195
+PROCESS state = 1 quantity = 155 tnext = 357.9727167843006
+failure = 0
+
+It's time for event in CREATE, time = 357.65355412127195
+CREATE state = 0 quantity = 157 tnext = 358.09033512600365
+PROCESS state = 1 quantity = 155 tnext = 357.9727167843006
+failure = 0
+
+It's time for event in PROCESS, time = 357.9727167843006
+CREATE state = 0 quantity = 157 tnext = 358.09033512600365
+PROCESS state = 1 quantity = 156 tnext = 359.0295045144465
+failure = 0
+
+It's time for event in CREATE, time = 358.09033512600365
+CREATE state = 0 quantity = 158 tnext = 358.3387925502939
+PROCESS state = 1 quantity = 156 tnext = 359.0295045144465
+failure = 0
+
+It's time for event in CREATE, time = 358.3387925502939
+CREATE state = 0 quantity = 159 tnext = 358.9065723870965
+PROCESS state = 1 quantity = 156 tnext = 359.0295045144465
+failure = 0
+
+It's time for event in CREATE, time = 358.9065723870965
+CREATE state = 0 quantity = 160 tnext = 359.5593356976501
+PROCESS state = 1 quantity = 156 tnext = 359.0295045144465
+failure = 0
+
+It's time for event in PROCESS, time = 359.0295045144465
+CREATE state = 0 quantity = 160 tnext = 359.5593356976501
+PROCESS state = 1 quantity = 157 tnext = 360.0531364429231
+failure = 0
+
+It's time for event in CREATE, time = 359.5593356976501
+CREATE state = 0 quantity = 161 tnext = 361.99182819266633
+PROCESS state = 1 quantity = 157 tnext = 360.0531364429231
+failure = 0
+
+It's time for event in PROCESS, time = 360.0531364429231
+CREATE state = 0 quantity = 161 tnext = 361.99182819266633
+PROCESS state = 1 quantity = 158 tnext = 360.43362222462076
+failure = 0
+
+It's time for event in PROCESS, time = 360.43362222462076
+CREATE state = 0 quantity = 161 tnext = 361.99182819266633
+PROCESS state = 1 quantity = 159 tnext = 360.6713559688798
+failure = 0
+
+It's time for event in PROCESS, time = 360.6713559688798
+CREATE state = 0 quantity = 161 tnext = 361.99182819266633
+PROCESS state = 1 quantity = 160 tnext = 361.9235103952081
+failure = 0
+
+It's time for event in PROCESS, time = 361.9235103952081
+CREATE state = 0 quantity = 161 tnext = 361.99182819266633
+PROCESS state = 0 quantity = 161 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 361.99182819266633
+CREATE state = 0 quantity = 162 tnext = 362.25469271860015
+PROCESS state = 1 quantity = 161 tnext = 362.14972244416083
+failure = 0
+
+It's time for event in PROCESS, time = 362.14972244416083
+CREATE state = 0 quantity = 162 tnext = 362.25469271860015
+PROCESS state = 0 quantity = 162 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 362.25469271860015
+CREATE state = 0 quantity = 163 tnext = 362.3613503724119
+PROCESS state = 1 quantity = 162 tnext = 364.57524821343077
+failure = 0
+
+It's time for event in CREATE, time = 362.3613503724119
+CREATE state = 0 quantity = 164 tnext = 369.26529640743695
+PROCESS state = 1 quantity = 162 tnext = 364.57524821343077
+failure = 0
+
+It's time for event in PROCESS, time = 364.57524821343077
+CREATE state = 0 quantity = 164 tnext = 369.26529640743695
+PROCESS state = 1 quantity = 163 tnext = 365.1820362551027
+failure = 0
+
+It's time for event in PROCESS, time = 365.1820362551027
+CREATE state = 0 quantity = 164 tnext = 369.26529640743695
+PROCESS state = 0 quantity = 164 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 369.26529640743695
+CREATE state = 0 quantity = 165 tnext = 369.9726320591747
+PROCESS state = 1 quantity = 164 tnext = 370.59070598774775
+failure = 0
+
+It's time for event in CREATE, time = 369.9726320591747
+CREATE state = 0 quantity = 166 tnext = 370.0941996452196
+PROCESS state = 1 quantity = 164 tnext = 370.59070598774775
+failure = 0
+
+It's time for event in CREATE, time = 370.0941996452196
+CREATE state = 0 quantity = 167 tnext = 374.6783375714103
+PROCESS state = 1 quantity = 164 tnext = 370.59070598774775
+failure = 0
+
+It's time for event in PROCESS, time = 370.59070598774775
+CREATE state = 0 quantity = 167 tnext = 374.6783375714103
+PROCESS state = 1 quantity = 165 tnext = 371.10269777250926
+failure = 0
+
+It's time for event in PROCESS, time = 371.10269777250926
+CREATE state = 0 quantity = 167 tnext = 374.6783375714103
+PROCESS state = 1 quantity = 166 tnext = 372.34762036838015
+failure = 0
+
+It's time for event in PROCESS, time = 372.34762036838015
+CREATE state = 0 quantity = 167 tnext = 374.6783375714103
+PROCESS state = 0 quantity = 167 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 374.6783375714103
+CREATE state = 0 quantity = 168 tnext = 374.90598877555635
+PROCESS state = 1 quantity = 167 tnext = 375.1259313738329
+failure = 0
+
+It's time for event in CREATE, time = 374.90598877555635
+CREATE state = 0 quantity = 169 tnext = 376.192149473171
+PROCESS state = 1 quantity = 167 tnext = 375.1259313738329
+failure = 0
+
+It's time for event in PROCESS, time = 375.1259313738329
+CREATE state = 0 quantity = 169 tnext = 376.192149473171
+PROCESS state = 1 quantity = 168 tnext = 375.4158850746645
+failure = 0
+
+It's time for event in PROCESS, time = 375.4158850746645
+CREATE state = 0 quantity = 169 tnext = 376.192149473171
+PROCESS state = 0 quantity = 169 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 376.192149473171
+CREATE state = 0 quantity = 170 tnext = 376.2050616427207
+PROCESS state = 1 quantity = 169 tnext = 376.7685617222081
+failure = 0
+
+It's time for event in CREATE, time = 376.2050616427207
+CREATE state = 0 quantity = 171 tnext = 379.38530081303213
+PROCESS state = 1 quantity = 169 tnext = 376.7685617222081
+failure = 0
+
+It's time for event in PROCESS, time = 376.7685617222081
+CREATE state = 0 quantity = 171 tnext = 379.38530081303213
+PROCESS state = 1 quantity = 170 tnext = 378.62215686361935
+failure = 0
+
+It's time for event in PROCESS, time = 378.62215686361935
+CREATE state = 0 quantity = 171 tnext = 379.38530081303213
+PROCESS state = 0 quantity = 171 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 379.38530081303213
+CREATE state = 0 quantity = 172 tnext = 381.13614711690605
+PROCESS state = 1 quantity = 171 tnext = 379.9397981549373
+failure = 0
+
+It's time for event in PROCESS, time = 379.9397981549373
+CREATE state = 0 quantity = 172 tnext = 381.13614711690605
+PROCESS state = 0 quantity = 172 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 381.13614711690605
+CREATE state = 0 quantity = 173 tnext = 385.9808367595104
+PROCESS state = 1 quantity = 172 tnext = 383.73791006550556
+failure = 0
+
+It's time for event in PROCESS, time = 383.73791006550556
+CREATE state = 0 quantity = 173 tnext = 385.9808367595104
+PROCESS state = 0 quantity = 173 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 385.9808367595104
+CREATE state = 0 quantity = 174 tnext = 388.3314396478314
+PROCESS state = 1 quantity = 173 tnext = 386.75098890663054
+failure = 0
+
+It's time for event in PROCESS, time = 386.75098890663054
+CREATE state = 0 quantity = 174 tnext = 388.3314396478314
+PROCESS state = 0 quantity = 174 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 388.3314396478314
+CREATE state = 0 quantity = 175 tnext = 390.88115955607765
+PROCESS state = 1 quantity = 174 tnext = 390.2974375077901
+failure = 0
+
+It's time for event in PROCESS, time = 390.2974375077901
+CREATE state = 0 quantity = 175 tnext = 390.88115955607765
+PROCESS state = 0 quantity = 175 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 390.88115955607765
+CREATE state = 0 quantity = 176 tnext = 391.7746235275008
+PROCESS state = 1 quantity = 175 tnext = 391.0444195695367
+failure = 0
+
+It's time for event in PROCESS, time = 391.0444195695367
+CREATE state = 0 quantity = 176 tnext = 391.7746235275008
+PROCESS state = 0 quantity = 176 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 391.7746235275008
+CREATE state = 0 quantity = 177 tnext = 395.4140595833759
+PROCESS state = 1 quantity = 176 tnext = 392.19098860513327
+failure = 0
+
+It's time for event in PROCESS, time = 392.19098860513327
+CREATE state = 0 quantity = 177 tnext = 395.4140595833759
+PROCESS state = 0 quantity = 177 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 395.4140595833759
+CREATE state = 0 quantity = 178 tnext = 396.59074025849236
+PROCESS state = 1 quantity = 177 tnext = 396.1117488965742
+failure = 0
+
+It's time for event in PROCESS, time = 396.1117488965742
+CREATE state = 0 quantity = 178 tnext = 396.59074025849236
+PROCESS state = 0 quantity = 178 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 396.59074025849236
+CREATE state = 0 quantity = 179 tnext = 399.45100610726
+PROCESS state = 1 quantity = 178 tnext = 397.63656070982313
+failure = 0
+
+It's time for event in PROCESS, time = 397.63656070982313
+CREATE state = 0 quantity = 179 tnext = 399.45100610726
+PROCESS state = 0 quantity = 179 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 399.45100610726
+CREATE state = 0 quantity = 180 tnext = 402.2285635295688
+PROCESS state = 1 quantity = 179 tnext = 400.0986128010416
+failure = 0
+
+It's time for event in PROCESS, time = 400.0986128010416
+CREATE state = 0 quantity = 180 tnext = 402.2285635295688
+PROCESS state = 0 quantity = 180 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 402.2285635295688
+CREATE state = 0 quantity = 181 tnext = 411.0885067543554
+PROCESS state = 1 quantity = 180 tnext = 402.5769764531388
+failure = 0
+
+It's time for event in PROCESS, time = 402.5769764531388
+CREATE state = 0 quantity = 181 tnext = 411.0885067543554
+PROCESS state = 0 quantity = 181 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 411.0885067543554
+CREATE state = 0 quantity = 182 tnext = 411.12758745363647
+PROCESS state = 1 quantity = 181 tnext = 414.6535026998349
+failure = 0
+
+It's time for event in CREATE, time = 411.12758745363647
+CREATE state = 0 quantity = 183 tnext = 411.49302821203804
+PROCESS state = 1 quantity = 181 tnext = 414.6535026998349
+failure = 0
+
+It's time for event in CREATE, time = 411.49302821203804
+CREATE state = 0 quantity = 184 tnext = 415.24627463703484
+PROCESS state = 1 quantity = 181 tnext = 414.6535026998349
+failure = 0
+
+It's time for event in PROCESS, time = 414.6535026998349
+CREATE state = 0 quantity = 184 tnext = 415.24627463703484
+PROCESS state = 1 quantity = 182 tnext = 415.1369849416875
+failure = 0
+
+It's time for event in PROCESS, time = 415.1369849416875
+CREATE state = 0 quantity = 184 tnext = 415.24627463703484
+PROCESS state = 1 quantity = 183 tnext = 416.4350203493503
+failure = 0
+
+It's time for event in CREATE, time = 415.24627463703484
+CREATE state = 0 quantity = 185 tnext = 417.22065282619445
+PROCESS state = 1 quantity = 183 tnext = 416.4350203493503
+failure = 0
+
+It's time for event in PROCESS, time = 416.4350203493503
+CREATE state = 0 quantity = 185 tnext = 417.22065282619445
+PROCESS state = 1 quantity = 184 tnext = 416.5280221987761
+failure = 0
+
+It's time for event in PROCESS, time = 416.5280221987761
+CREATE state = 0 quantity = 185 tnext = 417.22065282619445
+PROCESS state = 0 quantity = 185 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 417.22065282619445
+CREATE state = 0 quantity = 186 tnext = 426.17306820945834
+PROCESS state = 1 quantity = 185 tnext = 417.9545596319753
+failure = 0
+
+It's time for event in PROCESS, time = 417.9545596319753
+CREATE state = 0 quantity = 186 tnext = 426.17306820945834
+PROCESS state = 0 quantity = 186 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 426.17306820945834
+CREATE state = 0 quantity = 187 tnext = 426.87645091739967
+PROCESS state = 1 quantity = 186 tnext = 426.2332984674098
+failure = 0
+
+It's time for event in PROCESS, time = 426.2332984674098
+CREATE state = 0 quantity = 187 tnext = 426.87645091739967
+PROCESS state = 0 quantity = 187 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 426.87645091739967
+CREATE state = 0 quantity = 188 tnext = 427.9139403974721
+PROCESS state = 1 quantity = 187 tnext = 427.1461092077982
+failure = 0
+
+It's time for event in PROCESS, time = 427.1461092077982
+CREATE state = 0 quantity = 188 tnext = 427.9139403974721
+PROCESS state = 0 quantity = 188 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 427.9139403974721
+CREATE state = 0 quantity = 189 tnext = 434.0961706421617
+PROCESS state = 1 quantity = 188 tnext = 427.9969447323515
+failure = 0
+
+It's time for event in PROCESS, time = 427.9969447323515
+CREATE state = 0 quantity = 189 tnext = 434.0961706421617
+PROCESS state = 0 quantity = 189 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 434.0961706421617
+CREATE state = 0 quantity = 190 tnext = 434.57188116666083
+PROCESS state = 1 quantity = 189 tnext = 434.82781226311516
+failure = 0
+
+It's time for event in CREATE, time = 434.57188116666083
+CREATE state = 0 quantity = 191 tnext = 434.8013027096217
+PROCESS state = 1 quantity = 189 tnext = 434.82781226311516
+failure = 0
+
+It's time for event in CREATE, time = 434.8013027096217
+CREATE state = 0 quantity = 192 tnext = 436.1478078248275
+PROCESS state = 1 quantity = 189 tnext = 434.82781226311516
+failure = 0
+
+It's time for event in PROCESS, time = 434.82781226311516
+CREATE state = 0 quantity = 192 tnext = 436.1478078248275
+PROCESS state = 1 quantity = 190 tnext = 436.2735948617529
+failure = 0
+
+It's time for event in CREATE, time = 436.1478078248275
+CREATE state = 0 quantity = 193 tnext = 437.50711206912047
+PROCESS state = 1 quantity = 190 tnext = 436.2735948617529
+failure = 0
+
+It's time for event in PROCESS, time = 436.2735948617529
+CREATE state = 0 quantity = 193 tnext = 437.50711206912047
+PROCESS state = 1 quantity = 191 tnext = 436.8182750742576
+failure = 0
+
+It's time for event in PROCESS, time = 436.8182750742576
+CREATE state = 0 quantity = 193 tnext = 437.50711206912047
+PROCESS state = 1 quantity = 192 tnext = 437.50511573491724
+failure = 0
+
+It's time for event in PROCESS, time = 437.50511573491724
+CREATE state = 0 quantity = 193 tnext = 437.50711206912047
+PROCESS state = 0 quantity = 193 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 437.50711206912047
+CREATE state = 0 quantity = 194 tnext = 439.3039889160206
+PROCESS state = 1 quantity = 193 tnext = 438.1101168888131
+failure = 0
+
+It's time for event in PROCESS, time = 438.1101168888131
+CREATE state = 0 quantity = 194 tnext = 439.3039889160206
+PROCESS state = 0 quantity = 194 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 439.3039889160206
+CREATE state = 0 quantity = 195 tnext = 441.28623465762973
+PROCESS state = 1 quantity = 194 tnext = 439.8109917649896
+failure = 0
+
+It's time for event in PROCESS, time = 439.8109917649896
+CREATE state = 0 quantity = 195 tnext = 441.28623465762973
+PROCESS state = 0 quantity = 195 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 441.28623465762973
+CREATE state = 0 quantity = 196 tnext = 441.71675959887705
+PROCESS state = 1 quantity = 195 tnext = 441.74148906287
+failure = 0
+
+It's time for event in CREATE, time = 441.71675959887705
+CREATE state = 0 quantity = 197 tnext = 442.303633951744
+PROCESS state = 1 quantity = 195 tnext = 441.74148906287
+failure = 0
+
+It's time for event in PROCESS, time = 441.74148906287
+CREATE state = 0 quantity = 197 tnext = 442.303633951744
+PROCESS state = 1 quantity = 196 tnext = 442.0994256033617
+failure = 0
+
+It's time for event in PROCESS, time = 442.0994256033617
+CREATE state = 0 quantity = 197 tnext = 442.303633951744
+PROCESS state = 0 quantity = 197 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 442.303633951744
+CREATE state = 0 quantity = 198 tnext = 442.55145947791607
+PROCESS state = 1 quantity = 197 tnext = 443.32022976352687
+failure = 0
+
+It's time for event in CREATE, time = 442.55145947791607
+CREATE state = 0 quantity = 199 tnext = 442.6628211079113
+PROCESS state = 1 quantity = 197 tnext = 443.32022976352687
+failure = 0
+
+It's time for event in CREATE, time = 442.6628211079113
+CREATE state = 0 quantity = 200 tnext = 443.97119024863144
+PROCESS state = 1 quantity = 197 tnext = 443.32022976352687
+failure = 0
+
+It's time for event in PROCESS, time = 443.32022976352687
+CREATE state = 0 quantity = 200 tnext = 443.97119024863144
+PROCESS state = 1 quantity = 198 tnext = 443.5817002546576
+failure = 0
+
+It's time for event in PROCESS, time = 443.5817002546576
+CREATE state = 0 quantity = 200 tnext = 443.97119024863144
+PROCESS state = 1 quantity = 199 tnext = 444.9242801906536
+failure = 0
+
+It's time for event in CREATE, time = 443.97119024863144
+CREATE state = 0 quantity = 201 tnext = 444.54719983972393
+PROCESS state = 1 quantity = 199 tnext = 444.9242801906536
+failure = 0
+
+It's time for event in CREATE, time = 444.54719983972393
+CREATE state = 0 quantity = 202 tnext = 446.3006975996256
+PROCESS state = 1 quantity = 199 tnext = 444.9242801906536
+failure = 0
+
+It's time for event in PROCESS, time = 444.9242801906536
+CREATE state = 0 quantity = 202 tnext = 446.3006975996256
+PROCESS state = 1 quantity = 200 tnext = 447.122870196912
+failure = 0
+
+It's time for event in CREATE, time = 446.3006975996256
+CREATE state = 0 quantity = 203 tnext = 446.39439529517944
+PROCESS state = 1 quantity = 200 tnext = 447.122870196912
+failure = 0
+
+It's time for event in CREATE, time = 446.39439529517944
+CREATE state = 0 quantity = 204 tnext = 451.19800649286555
+PROCESS state = 1 quantity = 200 tnext = 447.122870196912
+failure = 0
+
+It's time for event in PROCESS, time = 447.122870196912
+CREATE state = 0 quantity = 204 tnext = 451.19800649286555
+PROCESS state = 1 quantity = 201 tnext = 447.23159418308023
+failure = 0
+
+It's time for event in PROCESS, time = 447.23159418308023
+CREATE state = 0 quantity = 204 tnext = 451.19800649286555
+PROCESS state = 1 quantity = 202 tnext = 447.73465594740236
+failure = 0
+
+It's time for event in PROCESS, time = 447.73465594740236
+CREATE state = 0 quantity = 204 tnext = 451.19800649286555
+PROCESS state = 1 quantity = 203 tnext = 448.7424403805362
+failure = 0
+
+It's time for event in PROCESS, time = 448.7424403805362
+CREATE state = 0 quantity = 204 tnext = 451.19800649286555
+PROCESS state = 0 quantity = 204 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 451.19800649286555
+CREATE state = 0 quantity = 205 tnext = 452.9830444626763
+PROCESS state = 1 quantity = 204 tnext = 452.7025040838674
+failure = 0
+
+It's time for event in PROCESS, time = 452.7025040838674
+CREATE state = 0 quantity = 205 tnext = 452.9830444626763
+PROCESS state = 0 quantity = 205 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 452.9830444626763
+CREATE state = 0 quantity = 206 tnext = 455.17417158053416
+PROCESS state = 1 quantity = 205 tnext = 454.11006513235935
+failure = 0
+
+It's time for event in PROCESS, time = 454.11006513235935
+CREATE state = 0 quantity = 206 tnext = 455.17417158053416
+PROCESS state = 0 quantity = 206 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 455.17417158053416
+CREATE state = 0 quantity = 207 tnext = 456.3029372106428
+PROCESS state = 1 quantity = 206 tnext = 460.30752134621247
+failure = 0
+
+It's time for event in CREATE, time = 456.3029372106428
+CREATE state = 0 quantity = 208 tnext = 457.2608603472437
+PROCESS state = 1 quantity = 206 tnext = 460.30752134621247
+failure = 0
+
+It's time for event in CREATE, time = 457.2608603472437
+CREATE state = 0 quantity = 209 tnext = 459.32137845800196
+PROCESS state = 1 quantity = 206 tnext = 460.30752134621247
+failure = 0
+
+It's time for event in CREATE, time = 459.32137845800196
+CREATE state = 0 quantity = 210 tnext = 459.9346654448144
+PROCESS state = 1 quantity = 206 tnext = 460.30752134621247
+failure = 0
+
+It's time for event in CREATE, time = 459.9346654448144
+CREATE state = 0 quantity = 211 tnext = 462.2290342113676
+PROCESS state = 1 quantity = 206 tnext = 460.30752134621247
+failure = 0
+
+It's time for event in PROCESS, time = 460.30752134621247
+CREATE state = 0 quantity = 211 tnext = 462.2290342113676
+PROCESS state = 1 quantity = 207 tnext = 460.40809248866225
+failure = 0
+
+It's time for event in PROCESS, time = 460.40809248866225
+CREATE state = 0 quantity = 211 tnext = 462.2290342113676
+PROCESS state = 1 quantity = 208 tnext = 461.56468051622227
+failure = 0
+
+It's time for event in PROCESS, time = 461.56468051622227
+CREATE state = 0 quantity = 211 tnext = 462.2290342113676
+PROCESS state = 1 quantity = 209 tnext = 461.661369356226
+failure = 0
+
+It's time for event in PROCESS, time = 461.661369356226
+CREATE state = 0 quantity = 211 tnext = 462.2290342113676
+PROCESS state = 1 quantity = 210 tnext = 463.2405204739697
+failure = 0
+
+It's time for event in CREATE, time = 462.2290342113676
+CREATE state = 0 quantity = 212 tnext = 465.9644878523165
+PROCESS state = 1 quantity = 210 tnext = 463.2405204739697
+failure = 0
+
+It's time for event in PROCESS, time = 463.2405204739697
+CREATE state = 0 quantity = 212 tnext = 465.9644878523165
+PROCESS state = 1 quantity = 211 tnext = 463.50212211660306
+failure = 0
+
+It's time for event in PROCESS, time = 463.50212211660306
+CREATE state = 0 quantity = 212 tnext = 465.9644878523165
+PROCESS state = 0 quantity = 212 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 465.9644878523165
+CREATE state = 0 quantity = 213 tnext = 466.8773192539307
+PROCESS state = 1 quantity = 212 tnext = 466.04024863799594
+failure = 0
+
+It's time for event in PROCESS, time = 466.04024863799594
+CREATE state = 0 quantity = 213 tnext = 466.8773192539307
+PROCESS state = 0 quantity = 213 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 466.8773192539307
+CREATE state = 0 quantity = 214 tnext = 469.0618308728955
+PROCESS state = 1 quantity = 213 tnext = 467.1185530998823
+failure = 0
+
+It's time for event in PROCESS, time = 467.1185530998823
+CREATE state = 0 quantity = 214 tnext = 469.0618308728955
+PROCESS state = 0 quantity = 214 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 469.0618308728955
+CREATE state = 0 quantity = 215 tnext = 474.51578474995773
+PROCESS state = 1 quantity = 214 tnext = 469.9758657934667
+failure = 0
+
+It's time for event in PROCESS, time = 469.9758657934667
+CREATE state = 0 quantity = 215 tnext = 474.51578474995773
+PROCESS state = 0 quantity = 215 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 474.51578474995773
+CREATE state = 0 quantity = 216 tnext = 474.92814582334125
+PROCESS state = 1 quantity = 215 tnext = 474.8164030373338
+failure = 0
+
+It's time for event in PROCESS, time = 474.8164030373338
+CREATE state = 0 quantity = 216 tnext = 474.92814582334125
+PROCESS state = 0 quantity = 216 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 474.92814582334125
+CREATE state = 0 quantity = 217 tnext = 475.70579714327545
+PROCESS state = 1 quantity = 216 tnext = 475.44075565639895
+failure = 0
+
+It's time for event in PROCESS, time = 475.44075565639895
+CREATE state = 0 quantity = 217 tnext = 475.70579714327545
+PROCESS state = 0 quantity = 217 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 475.70579714327545
+CREATE state = 0 quantity = 218 tnext = 475.83766884269096
+PROCESS state = 1 quantity = 217 tnext = 476.6583687329605
+failure = 0
+
+It's time for event in CREATE, time = 475.83766884269096
+CREATE state = 0 quantity = 219 tnext = 476.12311433578844
+PROCESS state = 1 quantity = 217 tnext = 476.6583687329605
+failure = 0
+
+It's time for event in CREATE, time = 476.12311433578844
+CREATE state = 0 quantity = 220 tnext = 477.09943389509385
+PROCESS state = 1 quantity = 217 tnext = 476.6583687329605
+failure = 0
+
+It's time for event in PROCESS, time = 476.6583687329605
+CREATE state = 0 quantity = 220 tnext = 477.09943389509385
+PROCESS state = 1 quantity = 218 tnext = 477.1329270397412
+failure = 0
+
+It's time for event in CREATE, time = 477.09943389509385
+CREATE state = 0 quantity = 221 tnext = 480.22473955321647
+PROCESS state = 1 quantity = 218 tnext = 477.1329270397412
+failure = 0
+
+It's time for event in PROCESS, time = 477.1329270397412
+CREATE state = 0 quantity = 221 tnext = 480.22473955321647
+PROCESS state = 1 quantity = 219 tnext = 478.8892837514646
+failure = 0
+
+It's time for event in PROCESS, time = 478.8892837514646
+CREATE state = 0 quantity = 221 tnext = 480.22473955321647
+PROCESS state = 1 quantity = 220 tnext = 480.7852791143551
+failure = 0
+
+It's time for event in CREATE, time = 480.22473955321647
+CREATE state = 0 quantity = 222 tnext = 481.4932731037325
+PROCESS state = 1 quantity = 220 tnext = 480.7852791143551
+failure = 0
+
+It's time for event in PROCESS, time = 480.7852791143551
+CREATE state = 0 quantity = 222 tnext = 481.4932731037325
+PROCESS state = 1 quantity = 221 tnext = 481.5295611918564
+failure = 0
+
+It's time for event in CREATE, time = 481.4932731037325
+CREATE state = 0 quantity = 223 tnext = 487.5410328357227
+PROCESS state = 1 quantity = 221 tnext = 481.5295611918564
+failure = 0
+
+It's time for event in PROCESS, time = 481.5295611918564
+CREATE state = 0 quantity = 223 tnext = 487.5410328357227
+PROCESS state = 1 quantity = 222 tnext = 484.5407491507704
+failure = 0
+
+It's time for event in PROCESS, time = 484.5407491507704
+CREATE state = 0 quantity = 223 tnext = 487.5410328357227
+PROCESS state = 0 quantity = 223 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 487.5410328357227
+CREATE state = 0 quantity = 224 tnext = 490.2816410008388
+PROCESS state = 1 quantity = 223 tnext = 491.52924405982924
+failure = 0
+
+It's time for event in CREATE, time = 490.2816410008388
+CREATE state = 0 quantity = 225 tnext = 490.3892496794771
+PROCESS state = 1 quantity = 223 tnext = 491.52924405982924
+failure = 0
+
+It's time for event in CREATE, time = 490.3892496794771
+CREATE state = 0 quantity = 226 tnext = 493.19730487375875
+PROCESS state = 1 quantity = 223 tnext = 491.52924405982924
+failure = 0
+
+It's time for event in PROCESS, time = 491.52924405982924
+CREATE state = 0 quantity = 226 tnext = 493.19730487375875
+PROCESS state = 1 quantity = 224 tnext = 494.7546346757824
+failure = 0
+
+It's time for event in CREATE, time = 493.19730487375875
+CREATE state = 0 quantity = 227 tnext = 509.7366835100955
+PROCESS state = 1 quantity = 224 tnext = 494.7546346757824
+failure = 0
+
+It's time for event in PROCESS, time = 494.7546346757824
+CREATE state = 0 quantity = 227 tnext = 509.7366835100955
+PROCESS state = 1 quantity = 225 tnext = 494.76917185527293
+failure = 0
+
+It's time for event in PROCESS, time = 494.76917185527293
+CREATE state = 0 quantity = 227 tnext = 509.7366835100955
+PROCESS state = 1 quantity = 226 tnext = 496.1543429802486
+failure = 0
+
+It's time for event in PROCESS, time = 496.1543429802486
+CREATE state = 0 quantity = 227 tnext = 509.7366835100955
+PROCESS state = 0 quantity = 227 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 509.7366835100955
+CREATE state = 0 quantity = 228 tnext = 510.3800432403646
+PROCESS state = 1 quantity = 227 tnext = 510.86207107515287
+failure = 0
+
+It's time for event in CREATE, time = 510.3800432403646
+CREATE state = 0 quantity = 229 tnext = 511.39714705612346
+PROCESS state = 1 quantity = 227 tnext = 510.86207107515287
+failure = 0
+
+It's time for event in PROCESS, time = 510.86207107515287
+CREATE state = 0 quantity = 229 tnext = 511.39714705612346
+PROCESS state = 1 quantity = 228 tnext = 511.0251006767121
+failure = 0
+
+It's time for event in PROCESS, time = 511.0251006767121
+CREATE state = 0 quantity = 229 tnext = 511.39714705612346
+PROCESS state = 0 quantity = 229 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 511.39714705612346
+CREATE state = 0 quantity = 230 tnext = 511.50444818944
+PROCESS state = 1 quantity = 229 tnext = 512.3884241177221
+failure = 0
+
+It's time for event in CREATE, time = 511.50444818944
+CREATE state = 0 quantity = 231 tnext = 513.1484451761282
+PROCESS state = 1 quantity = 229 tnext = 512.3884241177221
+failure = 0
+
+It's time for event in PROCESS, time = 512.3884241177221
+CREATE state = 0 quantity = 231 tnext = 513.1484451761282
+PROCESS state = 1 quantity = 230 tnext = 513.9208833034003
+failure = 0
+
+It's time for event in CREATE, time = 513.1484451761282
+CREATE state = 0 quantity = 232 tnext = 516.4318348540265
+PROCESS state = 1 quantity = 230 tnext = 513.9208833034003
+failure = 0
+
+It's time for event in PROCESS, time = 513.9208833034003
+CREATE state = 0 quantity = 232 tnext = 516.4318348540265
+PROCESS state = 1 quantity = 231 tnext = 518.208334736502
+failure = 0
+
+It's time for event in CREATE, time = 516.4318348540265
+CREATE state = 0 quantity = 233 tnext = 520.2511769924207
+PROCESS state = 1 quantity = 231 tnext = 518.208334736502
+failure = 0
+
+It's time for event in PROCESS, time = 518.208334736502
+CREATE state = 0 quantity = 233 tnext = 520.2511769924207
+PROCESS state = 1 quantity = 232 tnext = 521.476298725305
+failure = 0
+
+It's time for event in CREATE, time = 520.2511769924207
+CREATE state = 0 quantity = 234 tnext = 520.433794836246
+PROCESS state = 1 quantity = 232 tnext = 521.476298725305
+failure = 0
+
+It's time for event in CREATE, time = 520.433794836246
+CREATE state = 0 quantity = 235 tnext = 521.324838291187
+PROCESS state = 1 quantity = 232 tnext = 521.476298725305
+failure = 0
+
+It's time for event in CREATE, time = 521.324838291187
+CREATE state = 0 quantity = 236 tnext = 521.5218551216185
+PROCESS state = 1 quantity = 232 tnext = 521.476298725305
+failure = 0
+
+It's time for event in PROCESS, time = 521.476298725305
+CREATE state = 0 quantity = 236 tnext = 521.5218551216185
+PROCESS state = 1 quantity = 233 tnext = 521.9989156049764
+failure = 0
+
+It's time for event in CREATE, time = 521.5218551216185
+CREATE state = 0 quantity = 237 tnext = 522.0510406187851
+PROCESS state = 1 quantity = 233 tnext = 521.9989156049764
+failure = 0
+
+It's time for event in PROCESS, time = 521.9989156049764
+CREATE state = 0 quantity = 237 tnext = 522.0510406187851
+PROCESS state = 1 quantity = 234 tnext = 525.3223171726586
+failure = 0
+
+It's time for event in CREATE, time = 522.0510406187851
+CREATE state = 0 quantity = 238 tnext = 524.6382667965006
+PROCESS state = 1 quantity = 234 tnext = 525.3223171726586
+failure = 0
+
+It's time for event in CREATE, time = 524.6382667965006
+CREATE state = 0 quantity = 239 tnext = 524.8267143413221
+PROCESS state = 1 quantity = 234 tnext = 525.3223171726586
+failure = 0
+
+It's time for event in CREATE, time = 524.8267143413221
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 234 tnext = 525.3223171726586
+failure = 0
+
+It's time for event in PROCESS, time = 525.3223171726586
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 235 tnext = 525.942126422594
+failure = 0
+
+It's time for event in PROCESS, time = 525.942126422594
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 236 tnext = 526.8709886825619
+failure = 0
+
+It's time for event in PROCESS, time = 526.8709886825619
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 237 tnext = 528.0639561037477
+failure = 0
+
+It's time for event in PROCESS, time = 528.0639561037477
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 238 tnext = 528.8491663882302
+failure = 0
+
+It's time for event in PROCESS, time = 528.8491663882302
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 1 quantity = 239 tnext = 529.026261344094
+failure = 0
+
+It's time for event in PROCESS, time = 529.026261344094
+CREATE state = 0 quantity = 240 tnext = 530.7655381015909
+PROCESS state = 0 quantity = 240 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 530.7655381015909
+CREATE state = 0 quantity = 241 tnext = 531.5900071340886
+PROCESS state = 1 quantity = 240 tnext = 531.3003973979694
+failure = 0
+
+It's time for event in PROCESS, time = 531.3003973979694
+CREATE state = 0 quantity = 241 tnext = 531.5900071340886
+PROCESS state = 0 quantity = 241 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 531.5900071340886
+CREATE state = 0 quantity = 242 tnext = 532.4175550793865
+PROCESS state = 1 quantity = 241 tnext = 533.4323563523839
+failure = 0
+
+It's time for event in CREATE, time = 532.4175550793865
+CREATE state = 0 quantity = 243 tnext = 533.0638479814988
+PROCESS state = 1 quantity = 241 tnext = 533.4323563523839
+failure = 0
+
+It's time for event in CREATE, time = 533.0638479814988
+CREATE state = 0 quantity = 244 tnext = 536.0647218466477
+PROCESS state = 1 quantity = 241 tnext = 533.4323563523839
+failure = 0
+
+It's time for event in PROCESS, time = 533.4323563523839
+CREATE state = 0 quantity = 244 tnext = 536.0647218466477
+PROCESS state = 1 quantity = 242 tnext = 533.8369508932041
+failure = 0
+
+It's time for event in PROCESS, time = 533.8369508932041
+CREATE state = 0 quantity = 244 tnext = 536.0647218466477
+PROCESS state = 1 quantity = 243 tnext = 534.9826277265731
+failure = 0
+
+It's time for event in PROCESS, time = 534.9826277265731
+CREATE state = 0 quantity = 244 tnext = 536.0647218466477
+PROCESS state = 0 quantity = 244 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 536.0647218466477
+CREATE state = 0 quantity = 245 tnext = 540.9209686745645
+PROCESS state = 1 quantity = 244 tnext = 536.6986992923074
+failure = 0
+
+It's time for event in PROCESS, time = 536.6986992923074
+CREATE state = 0 quantity = 245 tnext = 540.9209686745645
+PROCESS state = 0 quantity = 245 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 540.9209686745645
+CREATE state = 0 quantity = 246 tnext = 542.7431571773549
+PROCESS state = 1 quantity = 245 tnext = 541.956405311371
+failure = 0
+
+It's time for event in PROCESS, time = 541.956405311371
+CREATE state = 0 quantity = 246 tnext = 542.7431571773549
+PROCESS state = 0 quantity = 246 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 542.7431571773549
+CREATE state = 0 quantity = 247 tnext = 543.574392871199
+PROCESS state = 1 quantity = 246 tnext = 542.9999595353428
+failure = 0
+
+It's time for event in PROCESS, time = 542.9999595353428
+CREATE state = 0 quantity = 247 tnext = 543.574392871199
+PROCESS state = 0 quantity = 247 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 543.574392871199
+CREATE state = 0 quantity = 248 tnext = 543.8038872432559
+PROCESS state = 1 quantity = 247 tnext = 543.5893015523778
+failure = 0
+
+It's time for event in PROCESS, time = 543.5893015523778
+CREATE state = 0 quantity = 248 tnext = 543.8038872432559
+PROCESS state = 0 quantity = 248 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 543.8038872432559
+CREATE state = 0 quantity = 249 tnext = 546.5594167259891
+PROCESS state = 1 quantity = 248 tnext = 544.171354722805
+failure = 0
+
+It's time for event in PROCESS, time = 544.171354722805
+CREATE state = 0 quantity = 249 tnext = 546.5594167259891
+PROCESS state = 0 quantity = 249 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 546.5594167259891
+CREATE state = 0 quantity = 250 tnext = 549.7186458311446
+PROCESS state = 1 quantity = 249 tnext = 548.5264575083098
+failure = 0
+
+It's time for event in PROCESS, time = 548.5264575083098
+CREATE state = 0 quantity = 250 tnext = 549.7186458311446
+PROCESS state = 0 quantity = 250 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 549.7186458311446
+CREATE state = 0 quantity = 251 tnext = 551.1490754462442
+PROCESS state = 1 quantity = 250 tnext = 550.3349333950995
+failure = 0
+
+It's time for event in PROCESS, time = 550.3349333950995
+CREATE state = 0 quantity = 251 tnext = 551.1490754462442
+PROCESS state = 0 quantity = 251 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 551.1490754462442
+CREATE state = 0 quantity = 252 tnext = 552.6703614067319
+PROCESS state = 1 quantity = 251 tnext = 552.5851729809742
+failure = 0
+
+It's time for event in PROCESS, time = 552.5851729809742
+CREATE state = 0 quantity = 252 tnext = 552.6703614067319
+PROCESS state = 0 quantity = 252 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 552.6703614067319
+CREATE state = 0 quantity = 253 tnext = 553.8852994921021
+PROCESS state = 1 quantity = 252 tnext = 554.3175095067774
+failure = 0
+
+It's time for event in CREATE, time = 553.8852994921021
+CREATE state = 0 quantity = 254 tnext = 555.5520190241065
+PROCESS state = 1 quantity = 252 tnext = 554.3175095067774
+failure = 0
+
+It's time for event in PROCESS, time = 554.3175095067774
+CREATE state = 0 quantity = 254 tnext = 555.5520190241065
+PROCESS state = 1 quantity = 253 tnext = 554.763602373413
+failure = 0
+
+It's time for event in PROCESS, time = 554.763602373413
+CREATE state = 0 quantity = 254 tnext = 555.5520190241065
+PROCESS state = 0 quantity = 254 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 555.5520190241065
+CREATE state = 0 quantity = 255 tnext = 555.8865259480948
+PROCESS state = 1 quantity = 254 tnext = 556.8269075803651
+failure = 0
+
+It's time for event in CREATE, time = 555.8865259480948
+CREATE state = 0 quantity = 256 tnext = 557.0011389740554
+PROCESS state = 1 quantity = 254 tnext = 556.8269075803651
+failure = 0
+
+It's time for event in PROCESS, time = 556.8269075803651
+CREATE state = 0 quantity = 256 tnext = 557.0011389740554
+PROCESS state = 1 quantity = 255 tnext = 556.8810556339723
+failure = 0
+
+It's time for event in PROCESS, time = 556.8810556339723
+CREATE state = 0 quantity = 256 tnext = 557.0011389740554
+PROCESS state = 0 quantity = 256 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 557.0011389740554
+CREATE state = 0 quantity = 257 tnext = 560.1165659889616
+PROCESS state = 1 quantity = 256 tnext = 557.5911611101197
+failure = 0
+
+It's time for event in PROCESS, time = 557.5911611101197
+CREATE state = 0 quantity = 257 tnext = 560.1165659889616
+PROCESS state = 0 quantity = 257 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 560.1165659889616
+CREATE state = 0 quantity = 258 tnext = 565.9619930107816
+PROCESS state = 1 quantity = 257 tnext = 561.0009515771153
+failure = 0
+
+It's time for event in PROCESS, time = 561.0009515771153
+CREATE state = 0 quantity = 258 tnext = 565.9619930107816
+PROCESS state = 0 quantity = 258 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 565.9619930107816
+CREATE state = 0 quantity = 259 tnext = 566.2025909025805
+PROCESS state = 1 quantity = 258 tnext = 566.0316515044238
+failure = 0
+
+It's time for event in PROCESS, time = 566.0316515044238
+CREATE state = 0 quantity = 259 tnext = 566.2025909025805
+PROCESS state = 0 quantity = 259 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 566.2025909025805
+CREATE state = 0 quantity = 260 tnext = 566.5544744336803
+PROCESS state = 1 quantity = 259 tnext = 566.4680072286106
+failure = 0
+
+It's time for event in PROCESS, time = 566.4680072286106
+CREATE state = 0 quantity = 260 tnext = 566.5544744336803
+PROCESS state = 0 quantity = 260 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 566.5544744336803
+CREATE state = 0 quantity = 261 tnext = 567.5310550531265
+PROCESS state = 1 quantity = 260 tnext = 566.8934176242783
+failure = 0
+
+It's time for event in PROCESS, time = 566.8934176242783
+CREATE state = 0 quantity = 261 tnext = 567.5310550531265
+PROCESS state = 0 quantity = 261 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 567.5310550531265
+CREATE state = 0 quantity = 262 tnext = 567.8649373807579
+PROCESS state = 1 quantity = 261 tnext = 569.3124381437531
+failure = 0
+
+It's time for event in CREATE, time = 567.8649373807579
+CREATE state = 0 quantity = 263 tnext = 571.8590381108536
+PROCESS state = 1 quantity = 261 tnext = 569.3124381437531
+failure = 0
+
+It's time for event in PROCESS, time = 569.3124381437531
+CREATE state = 0 quantity = 263 tnext = 571.8590381108536
+PROCESS state = 1 quantity = 262 tnext = 570.0019455882733
+failure = 0
+
+It's time for event in PROCESS, time = 570.0019455882733
+CREATE state = 0 quantity = 263 tnext = 571.8590381108536
+PROCESS state = 0 quantity = 263 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 571.8590381108536
+CREATE state = 0 quantity = 264 tnext = 574.823758486814
+PROCESS state = 1 quantity = 263 tnext = 572.0286444324558
+failure = 0
+
+It's time for event in PROCESS, time = 572.0286444324558
+CREATE state = 0 quantity = 264 tnext = 574.823758486814
+PROCESS state = 0 quantity = 264 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 574.823758486814
+CREATE state = 0 quantity = 265 tnext = 575.9774884847022
+PROCESS state = 1 quantity = 264 tnext = 576.0646941600472
+failure = 0
+
+It's time for event in CREATE, time = 575.9774884847022
+CREATE state = 0 quantity = 266 tnext = 576.1238959087062
+PROCESS state = 1 quantity = 264 tnext = 576.0646941600472
+failure = 0
+
+It's time for event in PROCESS, time = 576.0646941600472
+CREATE state = 0 quantity = 266 tnext = 576.1238959087062
+PROCESS state = 1 quantity = 265 tnext = 577.6660640433329
+failure = 0
+
+It's time for event in CREATE, time = 576.1238959087062
+CREATE state = 0 quantity = 267 tnext = 577.1779505490148
+PROCESS state = 1 quantity = 265 tnext = 577.6660640433329
+failure = 0
+
+It's time for event in CREATE, time = 577.1779505490148
+CREATE state = 0 quantity = 268 tnext = 577.3705111050664
+PROCESS state = 1 quantity = 265 tnext = 577.6660640433329
+failure = 0
+
+It's time for event in CREATE, time = 577.3705111050664
+CREATE state = 0 quantity = 269 tnext = 582.7066686097351
+PROCESS state = 1 quantity = 265 tnext = 577.6660640433329
+failure = 0
+
+It's time for event in PROCESS, time = 577.6660640433329
+CREATE state = 0 quantity = 269 tnext = 582.7066686097351
+PROCESS state = 1 quantity = 266 tnext = 577.8164911488892
+failure = 0
+
+It's time for event in PROCESS, time = 577.8164911488892
+CREATE state = 0 quantity = 269 tnext = 582.7066686097351
+PROCESS state = 1 quantity = 267 tnext = 577.9248469158542
+failure = 0
+
+It's time for event in PROCESS, time = 577.9248469158542
+CREATE state = 0 quantity = 269 tnext = 582.7066686097351
+PROCESS state = 1 quantity = 268 tnext = 578.0597654169097
+failure = 0
+
+It's time for event in PROCESS, time = 578.0597654169097
+CREATE state = 0 quantity = 269 tnext = 582.7066686097351
+PROCESS state = 0 quantity = 269 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 582.7066686097351
+CREATE state = 0 quantity = 270 tnext = 587.3136497321805
+PROCESS state = 1 quantity = 269 tnext = 585.1675843157161
+failure = 0
+
+It's time for event in PROCESS, time = 585.1675843157161
+CREATE state = 0 quantity = 270 tnext = 587.3136497321805
+PROCESS state = 0 quantity = 270 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 587.3136497321805
+CREATE state = 0 quantity = 271 tnext = 587.4962992239181
+PROCESS state = 1 quantity = 270 tnext = 588.9563751222802
+failure = 0
+
+It's time for event in CREATE, time = 587.4962992239181
+CREATE state = 0 quantity = 272 tnext = 589.2844010835753
+PROCESS state = 1 quantity = 270 tnext = 588.9563751222802
+failure = 0
+
+It's time for event in PROCESS, time = 588.9563751222802
+CREATE state = 0 quantity = 272 tnext = 589.2844010835753
+PROCESS state = 1 quantity = 271 tnext = 589.5070225302882
+failure = 0
+
+It's time for event in CREATE, time = 589.2844010835753
+CREATE state = 0 quantity = 273 tnext = 589.6986555239256
+PROCESS state = 1 quantity = 271 tnext = 589.5070225302882
+failure = 0
+
+It's time for event in PROCESS, time = 589.5070225302882
+CREATE state = 0 quantity = 273 tnext = 589.6986555239256
+PROCESS state = 1 quantity = 272 tnext = 590.7165893760287
+failure = 0
+
+It's time for event in CREATE, time = 589.6986555239256
+CREATE state = 0 quantity = 274 tnext = 590.2124554746092
+PROCESS state = 1 quantity = 272 tnext = 590.7165893760287
+failure = 0
+
+It's time for event in CREATE, time = 590.2124554746092
+CREATE state = 0 quantity = 275 tnext = 591.9325119542168
+PROCESS state = 1 quantity = 272 tnext = 590.7165893760287
+failure = 0
+
+It's time for event in PROCESS, time = 590.7165893760287
+CREATE state = 0 quantity = 275 tnext = 591.9325119542168
+PROCESS state = 1 quantity = 273 tnext = 590.9480445109467
+failure = 0
+
+It's time for event in PROCESS, time = 590.9480445109467
+CREATE state = 0 quantity = 275 tnext = 591.9325119542168
+PROCESS state = 1 quantity = 274 tnext = 591.3388117924842
+failure = 0
+
+It's time for event in PROCESS, time = 591.3388117924842
+CREATE state = 0 quantity = 275 tnext = 591.9325119542168
+PROCESS state = 0 quantity = 275 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 591.9325119542168
+CREATE state = 0 quantity = 276 tnext = 598.208070152553
+PROCESS state = 1 quantity = 275 tnext = 593.1138020764025
+failure = 0
+
+It's time for event in PROCESS, time = 593.1138020764025
+CREATE state = 0 quantity = 276 tnext = 598.208070152553
+PROCESS state = 0 quantity = 276 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 598.208070152553
+CREATE state = 0 quantity = 277 tnext = 599.2453286861115
+PROCESS state = 1 quantity = 276 tnext = 600.1556313056703
+failure = 0
+
+It's time for event in CREATE, time = 599.2453286861115
+CREATE state = 0 quantity = 278 tnext = 600.4787773409475
+PROCESS state = 1 quantity = 276 tnext = 600.1556313056703
+failure = 0
+
+It's time for event in PROCESS, time = 600.1556313056703
+CREATE state = 0 quantity = 278 tnext = 600.4787773409475
+PROCESS state = 1 quantity = 277 tnext = 600.4922340584371
+failure = 0
+
+It's time for event in CREATE, time = 600.4787773409475
+CREATE state = 0 quantity = 279 tnext = 600.8823619996375
+PROCESS state = 1 quantity = 277 tnext = 600.4922340584371
+failure = 0
+
+It's time for event in PROCESS, time = 600.4922340584371
+CREATE state = 0 quantity = 279 tnext = 600.8823619996375
+PROCESS state = 1 quantity = 278 tnext = 600.5640118688079
+failure = 0
+
+It's time for event in PROCESS, time = 600.5640118688079
+CREATE state = 0 quantity = 279 tnext = 600.8823619996375
+PROCESS state = 0 quantity = 279 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 600.8823619996375
+CREATE state = 0 quantity = 280 tnext = 601.0724102886732
+PROCESS state = 1 quantity = 279 tnext = 600.88305761636
+failure = 0
+
+It's time for event in PROCESS, time = 600.88305761636
+CREATE state = 0 quantity = 280 tnext = 601.0724102886732
+PROCESS state = 0 quantity = 280 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 601.0724102886732
+CREATE state = 0 quantity = 281 tnext = 601.625139299421
+PROCESS state = 1 quantity = 280 tnext = 601.1124771617294
+failure = 0
+
+It's time for event in PROCESS, time = 601.1124771617294
+CREATE state = 0 quantity = 281 tnext = 601.625139299421
+PROCESS state = 0 quantity = 281 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 601.625139299421
+CREATE state = 0 quantity = 282 tnext = 602.6405266929345
+PROCESS state = 1 quantity = 281 tnext = 602.0862026373385
+failure = 0
+
+It's time for event in PROCESS, time = 602.0862026373385
+CREATE state = 0 quantity = 282 tnext = 602.6405266929345
+PROCESS state = 0 quantity = 282 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 602.6405266929345
+CREATE state = 0 quantity = 283 tnext = 604.4018344469196
+PROCESS state = 1 quantity = 282 tnext = 603.006657627682
+failure = 0
+
+It's time for event in PROCESS, time = 603.006657627682
+CREATE state = 0 quantity = 283 tnext = 604.4018344469196
+PROCESS state = 0 quantity = 283 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 604.4018344469196
+CREATE state = 0 quantity = 284 tnext = 605.0964477460689
+PROCESS state = 1 quantity = 283 tnext = 604.567108393556
+failure = 0
+
+It's time for event in PROCESS, time = 604.567108393556
+CREATE state = 0 quantity = 284 tnext = 605.0964477460689
+PROCESS state = 0 quantity = 284 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 605.0964477460689
+CREATE state = 0 quantity = 285 tnext = 605.6173995731721
+PROCESS state = 1 quantity = 284 tnext = 605.131843988292
+failure = 0
+
+It's time for event in PROCESS, time = 605.131843988292
+CREATE state = 0 quantity = 285 tnext = 605.6173995731721
+PROCESS state = 0 quantity = 285 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 605.6173995731721
+CREATE state = 0 quantity = 286 tnext = 606.5726545730242
+PROCESS state = 1 quantity = 285 tnext = 606.9723804673464
+failure = 0
+
+It's time for event in CREATE, time = 606.5726545730242
+CREATE state = 0 quantity = 287 tnext = 607.207381948024
+PROCESS state = 1 quantity = 285 tnext = 606.9723804673464
+failure = 0
+
+It's time for event in PROCESS, time = 606.9723804673464
+CREATE state = 0 quantity = 287 tnext = 607.207381948024
+PROCESS state = 1 quantity = 286 tnext = 609.6032736056857
+failure = 0
+
+It's time for event in CREATE, time = 607.207381948024
+CREATE state = 0 quantity = 288 tnext = 607.4097769374653
+PROCESS state = 1 quantity = 286 tnext = 609.6032736056857
+failure = 0
+
+It's time for event in CREATE, time = 607.4097769374653
+CREATE state = 0 quantity = 289 tnext = 608.3957923985089
+PROCESS state = 1 quantity = 286 tnext = 609.6032736056857
+failure = 0
+
+It's time for event in CREATE, time = 608.3957923985089
+CREATE state = 0 quantity = 290 tnext = 608.7616966260695
+PROCESS state = 1 quantity = 286 tnext = 609.6032736056857
+failure = 0
+
+It's time for event in CREATE, time = 608.7616966260695
+CREATE state = 0 quantity = 291 tnext = 612.4495463531503
+PROCESS state = 1 quantity = 286 tnext = 609.6032736056857
+failure = 0
+
+It's time for event in PROCESS, time = 609.6032736056857
+CREATE state = 0 quantity = 291 tnext = 612.4495463531503
+PROCESS state = 1 quantity = 287 tnext = 609.9186920460562
+failure = 0
+
+It's time for event in PROCESS, time = 609.9186920460562
+CREATE state = 0 quantity = 291 tnext = 612.4495463531503
+PROCESS state = 1 quantity = 288 tnext = 612.2251107907553
+failure = 0
+
+It's time for event in PROCESS, time = 612.2251107907553
+CREATE state = 0 quantity = 291 tnext = 612.4495463531503
+PROCESS state = 1 quantity = 289 tnext = 612.9587719322682
+failure = 0
+
+It's time for event in CREATE, time = 612.4495463531503
+CREATE state = 0 quantity = 292 tnext = 613.2818432516677
+PROCESS state = 1 quantity = 289 tnext = 612.9587719322682
+failure = 0
+
+It's time for event in PROCESS, time = 612.9587719322682
+CREATE state = 0 quantity = 292 tnext = 613.2818432516677
+PROCESS state = 1 quantity = 290 tnext = 613.6092792821507
+failure = 0
+
+It's time for event in CREATE, time = 613.2818432516677
+CREATE state = 0 quantity = 293 tnext = 618.752048663091
+PROCESS state = 1 quantity = 290 tnext = 613.6092792821507
+failure = 0
+
+It's time for event in PROCESS, time = 613.6092792821507
+CREATE state = 0 quantity = 293 tnext = 618.752048663091
+PROCESS state = 1 quantity = 291 tnext = 614.4862060300544
+failure = 0
+
+It's time for event in PROCESS, time = 614.4862060300544
+CREATE state = 0 quantity = 293 tnext = 618.752048663091
+PROCESS state = 1 quantity = 292 tnext = 616.4031367832387
+failure = 0
+
+It's time for event in PROCESS, time = 616.4031367832387
+CREATE state = 0 quantity = 293 tnext = 618.752048663091
+PROCESS state = 0 quantity = 293 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 618.752048663091
+CREATE state = 0 quantity = 294 tnext = 619.3299641145888
+PROCESS state = 1 quantity = 293 tnext = 618.8617622529994
+failure = 0
+
+It's time for event in PROCESS, time = 618.8617622529994
+CREATE state = 0 quantity = 294 tnext = 619.3299641145888
+PROCESS state = 0 quantity = 294 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 619.3299641145888
+CREATE state = 0 quantity = 295 tnext = 622.8787711660083
+PROCESS state = 1 quantity = 294 tnext = 620.1903545004557
+failure = 0
+
+It's time for event in PROCESS, time = 620.1903545004557
+CREATE state = 0 quantity = 295 tnext = 622.8787711660083
+PROCESS state = 0 quantity = 295 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 622.8787711660083
+CREATE state = 0 quantity = 296 tnext = 625.0431901073023
+PROCESS state = 1 quantity = 295 tnext = 624.2075394390306
+failure = 0
+
+It's time for event in PROCESS, time = 624.2075394390306
+CREATE state = 0 quantity = 296 tnext = 625.0431901073023
+PROCESS state = 0 quantity = 296 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 625.0431901073023
+CREATE state = 0 quantity = 297 tnext = 626.3718316411104
+PROCESS state = 1 quantity = 296 tnext = 627.0564327990394
+failure = 0
+
+It's time for event in CREATE, time = 626.3718316411104
+CREATE state = 0 quantity = 298 tnext = 626.6819582097208
+PROCESS state = 1 quantity = 296 tnext = 627.0564327990394
+failure = 0
+
+It's time for event in CREATE, time = 626.6819582097208
+CREATE state = 0 quantity = 299 tnext = 627.8427326257756
+PROCESS state = 1 quantity = 296 tnext = 627.0564327990394
+failure = 0
+
+It's time for event in PROCESS, time = 627.0564327990394
+CREATE state = 0 quantity = 299 tnext = 627.8427326257756
+PROCESS state = 1 quantity = 297 tnext = 628.7599444184017
+failure = 0
+
+It's time for event in CREATE, time = 627.8427326257756
+CREATE state = 0 quantity = 300 tnext = 629.3220188945285
+PROCESS state = 1 quantity = 297 tnext = 628.7599444184017
+failure = 0
+
+It's time for event in PROCESS, time = 628.7599444184017
+CREATE state = 0 quantity = 300 tnext = 629.3220188945285
+PROCESS state = 1 quantity = 298 tnext = 629.6477143143628
+failure = 0
+
+It's time for event in CREATE, time = 629.3220188945285
+CREATE state = 0 quantity = 301 tnext = 630.5545989456344
+PROCESS state = 1 quantity = 298 tnext = 629.6477143143628
+failure = 0
+
+It's time for event in PROCESS, time = 629.6477143143628
+CREATE state = 0 quantity = 301 tnext = 630.5545989456344
+PROCESS state = 1 quantity = 299 tnext = 629.8446002752797
+failure = 0
+
+It's time for event in PROCESS, time = 629.8446002752797
+CREATE state = 0 quantity = 301 tnext = 630.5545989456344
+PROCESS state = 1 quantity = 300 tnext = 630.0501548985687
+failure = 0
+
+It's time for event in PROCESS, time = 630.0501548985687
+CREATE state = 0 quantity = 301 tnext = 630.5545989456344
+PROCESS state = 0 quantity = 301 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 630.5545989456344
+CREATE state = 0 quantity = 302 tnext = 633.3905585078843
+PROCESS state = 1 quantity = 301 tnext = 630.8087208880423
+failure = 0
+
+It's time for event in PROCESS, time = 630.8087208880423
+CREATE state = 0 quantity = 302 tnext = 633.3905585078843
+PROCESS state = 0 quantity = 302 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 633.3905585078843
+CREATE state = 0 quantity = 303 tnext = 634.2669502966706
+PROCESS state = 1 quantity = 302 tnext = 635.6046758893696
+failure = 0
+
+It's time for event in CREATE, time = 634.2669502966706
+CREATE state = 0 quantity = 304 tnext = 639.9969814451626
+PROCESS state = 1 quantity = 302 tnext = 635.6046758893696
+failure = 0
+
+It's time for event in PROCESS, time = 635.6046758893696
+CREATE state = 0 quantity = 304 tnext = 639.9969814451626
+PROCESS state = 1 quantity = 303 tnext = 636.5192452472029
+failure = 0
+
+It's time for event in PROCESS, time = 636.5192452472029
+CREATE state = 0 quantity = 304 tnext = 639.9969814451626
+PROCESS state = 0 quantity = 304 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 639.9969814451626
+CREATE state = 0 quantity = 305 tnext = 642.5236879521395
+PROCESS state = 1 quantity = 304 tnext = 641.7095349941574
+failure = 0
+
+It's time for event in PROCESS, time = 641.7095349941574
+CREATE state = 0 quantity = 305 tnext = 642.5236879521395
+PROCESS state = 0 quantity = 305 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 642.5236879521395
+CREATE state = 0 quantity = 306 tnext = 643.8398907411802
+PROCESS state = 1 quantity = 305 tnext = 645.1812878392703
+failure = 0
+
+It's time for event in CREATE, time = 643.8398907411802
+CREATE state = 0 quantity = 307 tnext = 648.2386582012429
+PROCESS state = 1 quantity = 305 tnext = 645.1812878392703
+failure = 0
+
+It's time for event in PROCESS, time = 645.1812878392703
+CREATE state = 0 quantity = 307 tnext = 648.2386582012429
+PROCESS state = 1 quantity = 306 tnext = 645.5911801936692
+failure = 0
+
+It's time for event in PROCESS, time = 645.5911801936692
+CREATE state = 0 quantity = 307 tnext = 648.2386582012429
+PROCESS state = 0 quantity = 307 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 648.2386582012429
+CREATE state = 0 quantity = 308 tnext = 648.981555649177
+PROCESS state = 1 quantity = 307 tnext = 648.4857985618327
+failure = 0
+
+It's time for event in PROCESS, time = 648.4857985618327
+CREATE state = 0 quantity = 308 tnext = 648.981555649177
+PROCESS state = 0 quantity = 308 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 648.981555649177
+CREATE state = 0 quantity = 309 tnext = 649.5799258348032
+PROCESS state = 1 quantity = 308 tnext = 649.7653370889545
+failure = 0
+
+It's time for event in CREATE, time = 649.5799258348032
+CREATE state = 0 quantity = 310 tnext = 649.8052112164971
+PROCESS state = 1 quantity = 308 tnext = 649.7653370889545
+failure = 0
+
+It's time for event in PROCESS, time = 649.7653370889545
+CREATE state = 0 quantity = 310 tnext = 649.8052112164971
+PROCESS state = 1 quantity = 309 tnext = 650.690048937512
+failure = 0
+
+It's time for event in CREATE, time = 649.8052112164971
+CREATE state = 0 quantity = 311 tnext = 651.6571354961177
+PROCESS state = 1 quantity = 309 tnext = 650.690048937512
+failure = 0
+
+It's time for event in PROCESS, time = 650.690048937512
+CREATE state = 0 quantity = 311 tnext = 651.6571354961177
+PROCESS state = 1 quantity = 310 tnext = 652.5499796668275
+failure = 0
+
+It's time for event in CREATE, time = 651.6571354961177
+CREATE state = 0 quantity = 312 tnext = 655.3325446911747
+PROCESS state = 1 quantity = 310 tnext = 652.5499796668275
+failure = 0
+
+It's time for event in PROCESS, time = 652.5499796668275
+CREATE state = 0 quantity = 312 tnext = 655.3325446911747
+PROCESS state = 1 quantity = 311 tnext = 653.7767414203101
+failure = 0
+
+It's time for event in PROCESS, time = 653.7767414203101
+CREATE state = 0 quantity = 312 tnext = 655.3325446911747
+PROCESS state = 0 quantity = 312 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 655.3325446911747
+CREATE state = 0 quantity = 313 tnext = 656.2833999566272
+PROCESS state = 1 quantity = 312 tnext = 655.7405004277632
+failure = 0
+
+It's time for event in PROCESS, time = 655.7405004277632
+CREATE state = 0 quantity = 313 tnext = 656.2833999566272
+PROCESS state = 0 quantity = 313 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 656.2833999566272
+CREATE state = 0 quantity = 314 tnext = 658.1281705014545
+PROCESS state = 1 quantity = 313 tnext = 656.8987684547609
+failure = 0
+
+It's time for event in PROCESS, time = 656.8987684547609
+CREATE state = 0 quantity = 314 tnext = 658.1281705014545
+PROCESS state = 0 quantity = 314 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 658.1281705014545
+CREATE state = 0 quantity = 315 tnext = 661.7250547472236
+PROCESS state = 1 quantity = 314 tnext = 658.4544806989595
+failure = 0
+
+It's time for event in PROCESS, time = 658.4544806989595
+CREATE state = 0 quantity = 315 tnext = 661.7250547472236
+PROCESS state = 0 quantity = 315 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 661.7250547472236
+CREATE state = 0 quantity = 316 tnext = 663.1897540534769
+PROCESS state = 1 quantity = 315 tnext = 662.591748498686
+failure = 0
+
+It's time for event in PROCESS, time = 662.591748498686
+CREATE state = 0 quantity = 316 tnext = 663.1897540534769
+PROCESS state = 0 quantity = 316 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 663.1897540534769
+CREATE state = 0 quantity = 317 tnext = 663.4782362874919
+PROCESS state = 1 quantity = 316 tnext = 663.780519545712
+failure = 0
+
+It's time for event in CREATE, time = 663.4782362874919
+CREATE state = 0 quantity = 318 tnext = 664.3199480583714
+PROCESS state = 1 quantity = 316 tnext = 663.780519545712
+failure = 0
+
+It's time for event in PROCESS, time = 663.780519545712
+CREATE state = 0 quantity = 318 tnext = 664.3199480583714
+PROCESS state = 1 quantity = 317 tnext = 663.8939379143576
+failure = 0
+
+It's time for event in PROCESS, time = 663.8939379143576
+CREATE state = 0 quantity = 318 tnext = 664.3199480583714
+PROCESS state = 0 quantity = 318 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 664.3199480583714
+CREATE state = 0 quantity = 319 tnext = 669.2207216902315
+PROCESS state = 1 quantity = 318 tnext = 665.617923850288
+failure = 0
+
+It's time for event in PROCESS, time = 665.617923850288
+CREATE state = 0 quantity = 319 tnext = 669.2207216902315
+PROCESS state = 0 quantity = 319 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 669.2207216902315
+CREATE state = 0 quantity = 320 tnext = 673.7026681811991
+PROCESS state = 1 quantity = 319 tnext = 669.4165473447815
+failure = 0
+
+It's time for event in PROCESS, time = 669.4165473447815
+CREATE state = 0 quantity = 320 tnext = 673.7026681811991
+PROCESS state = 0 quantity = 320 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 673.7026681811991
+CREATE state = 0 quantity = 321 tnext = 674.7970583365953
+PROCESS state = 1 quantity = 320 tnext = 673.8302672436705
+failure = 0
+
+It's time for event in PROCESS, time = 673.8302672436705
+CREATE state = 0 quantity = 321 tnext = 674.7970583365953
+PROCESS state = 0 quantity = 321 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 674.7970583365953
+CREATE state = 0 quantity = 322 tnext = 685.8357213339591
+PROCESS state = 1 quantity = 321 tnext = 675.7250797637228
+failure = 0
+
+It's time for event in PROCESS, time = 675.7250797637228
+CREATE state = 0 quantity = 322 tnext = 685.8357213339591
+PROCESS state = 0 quantity = 322 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 685.8357213339591
+CREATE state = 0 quantity = 323 tnext = 686.7333474645288
+PROCESS state = 1 quantity = 322 tnext = 685.8697153527946
+failure = 0
+
+It's time for event in PROCESS, time = 685.8697153527946
+CREATE state = 0 quantity = 323 tnext = 686.7333474645288
+PROCESS state = 0 quantity = 323 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 686.7333474645288
+CREATE state = 0 quantity = 324 tnext = 690.8475603782533
+PROCESS state = 1 quantity = 323 tnext = 688.4439685393713
+failure = 0
+
+It's time for event in PROCESS, time = 688.4439685393713
+CREATE state = 0 quantity = 324 tnext = 690.8475603782533
+PROCESS state = 0 quantity = 324 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 690.8475603782533
+CREATE state = 0 quantity = 325 tnext = 695.7292624814926
+PROCESS state = 1 quantity = 324 tnext = 692.1131390810502
+failure = 0
+
+It's time for event in PROCESS, time = 692.1131390810502
+CREATE state = 0 quantity = 325 tnext = 695.7292624814926
+PROCESS state = 0 quantity = 325 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 695.7292624814926
+CREATE state = 0 quantity = 326 tnext = 695.8522690836431
+PROCESS state = 1 quantity = 325 tnext = 696.0779519627556
+failure = 0
+
+It's time for event in CREATE, time = 695.8522690836431
+CREATE state = 0 quantity = 327 tnext = 696.035532299898
+PROCESS state = 1 quantity = 325 tnext = 696.0779519627556
+failure = 0
+
+It's time for event in CREATE, time = 696.035532299898
+CREATE state = 0 quantity = 328 tnext = 698.1256273576582
+PROCESS state = 1 quantity = 325 tnext = 696.0779519627556
+failure = 0
+
+It's time for event in PROCESS, time = 696.0779519627556
+CREATE state = 0 quantity = 328 tnext = 698.1256273576582
+PROCESS state = 1 quantity = 326 tnext = 698.9114678199355
+failure = 0
+
+It's time for event in CREATE, time = 698.1256273576582
+CREATE state = 0 quantity = 329 tnext = 700.8120640043487
+PROCESS state = 1 quantity = 326 tnext = 698.9114678199355
+failure = 0
+
+It's time for event in PROCESS, time = 698.9114678199355
+CREATE state = 0 quantity = 329 tnext = 700.8120640043487
+PROCESS state = 1 quantity = 327 tnext = 699.9030952435542
+failure = 0
+
+It's time for event in PROCESS, time = 699.9030952435542
+CREATE state = 0 quantity = 329 tnext = 700.8120640043487
+PROCESS state = 1 quantity = 328 tnext = 701.3668852592225
+failure = 0
+
+It's time for event in CREATE, time = 700.8120640043487
+CREATE state = 0 quantity = 330 tnext = 703.9327475093328
+PROCESS state = 1 quantity = 328 tnext = 701.3668852592225
+failure = 0
+
+It's time for event in PROCESS, time = 701.3668852592225
+CREATE state = 0 quantity = 330 tnext = 703.9327475093328
+PROCESS state = 1 quantity = 329 tnext = 701.4900595306435
+failure = 0
+
+It's time for event in PROCESS, time = 701.4900595306435
+CREATE state = 0 quantity = 330 tnext = 703.9327475093328
+PROCESS state = 0 quantity = 330 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 703.9327475093328
+CREATE state = 0 quantity = 331 tnext = 703.9815319685864
+PROCESS state = 1 quantity = 330 tnext = 705.0974105077242
+failure = 0
+
+It's time for event in CREATE, time = 703.9815319685864
+CREATE state = 0 quantity = 332 tnext = 708.8254656893532
+PROCESS state = 1 quantity = 330 tnext = 705.0974105077242
+failure = 0
+
+It's time for event in PROCESS, time = 705.0974105077242
+CREATE state = 0 quantity = 332 tnext = 708.8254656893532
+PROCESS state = 1 quantity = 331 tnext = 707.2858407215509
+failure = 0
+
+It's time for event in PROCESS, time = 707.2858407215509
+CREATE state = 0 quantity = 332 tnext = 708.8254656893532
+PROCESS state = 0 quantity = 332 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 708.8254656893532
+CREATE state = 0 quantity = 333 tnext = 714.060920438834
+PROCESS state = 1 quantity = 332 tnext = 709.0440619192237
+failure = 0
+
+It's time for event in PROCESS, time = 709.0440619192237
+CREATE state = 0 quantity = 333 tnext = 714.060920438834
+PROCESS state = 0 quantity = 333 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 714.060920438834
+CREATE state = 0 quantity = 334 tnext = 722.0436582271357
+PROCESS state = 1 quantity = 333 tnext = 715.9310980764719
+failure = 0
+
+It's time for event in PROCESS, time = 715.9310980764719
+CREATE state = 0 quantity = 334 tnext = 722.0436582271357
+PROCESS state = 0 quantity = 334 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 722.0436582271357
+CREATE state = 0 quantity = 335 tnext = 722.9331785761227
+PROCESS state = 1 quantity = 334 tnext = 723.8656144672073
+failure = 0
+
+It's time for event in CREATE, time = 722.9331785761227
+CREATE state = 0 quantity = 336 tnext = 723.0273048096394
+PROCESS state = 1 quantity = 334 tnext = 723.8656144672073
+failure = 0
+
+It's time for event in CREATE, time = 723.0273048096394
+CREATE state = 0 quantity = 337 tnext = 724.0970907264593
+PROCESS state = 1 quantity = 334 tnext = 723.8656144672073
+failure = 0
+
+It's time for event in PROCESS, time = 723.8656144672073
+CREATE state = 0 quantity = 337 tnext = 724.0970907264593
+PROCESS state = 1 quantity = 335 tnext = 724.472938891721
+failure = 0
+
+It's time for event in CREATE, time = 724.0970907264593
+CREATE state = 0 quantity = 338 tnext = 726.83543981099
+PROCESS state = 1 quantity = 335 tnext = 724.472938891721
+failure = 0
+
+It's time for event in PROCESS, time = 724.472938891721
+CREATE state = 0 quantity = 338 tnext = 726.83543981099
+PROCESS state = 1 quantity = 336 tnext = 726.3301332762014
+failure = 0
+
+It's time for event in PROCESS, time = 726.3301332762014
+CREATE state = 0 quantity = 338 tnext = 726.83543981099
+PROCESS state = 1 quantity = 337 tnext = 726.9561381404878
+failure = 0
+
+It's time for event in CREATE, time = 726.83543981099
+CREATE state = 0 quantity = 339 tnext = 727.5047415122766
+PROCESS state = 1 quantity = 337 tnext = 726.9561381404878
+failure = 0
+
+It's time for event in PROCESS, time = 726.9561381404878
+CREATE state = 0 quantity = 339 tnext = 727.5047415122766
+PROCESS state = 1 quantity = 338 tnext = 727.6285756990404
+failure = 0
+
+It's time for event in CREATE, time = 727.5047415122766
+CREATE state = 0 quantity = 340 tnext = 727.9001508493128
+PROCESS state = 1 quantity = 338 tnext = 727.6285756990404
+failure = 0
+
+It's time for event in PROCESS, time = 727.6285756990404
+CREATE state = 0 quantity = 340 tnext = 727.9001508493128
+PROCESS state = 1 quantity = 339 tnext = 728.144624500446
+failure = 0
+
+It's time for event in CREATE, time = 727.9001508493128
+CREATE state = 0 quantity = 341 tnext = 728.8046818399414
+PROCESS state = 1 quantity = 339 tnext = 728.144624500446
+failure = 0
+
+It's time for event in PROCESS, time = 728.144624500446
+CREATE state = 0 quantity = 341 tnext = 728.8046818399414
+PROCESS state = 1 quantity = 340 tnext = 728.5927748345803
+failure = 0
+
+It's time for event in PROCESS, time = 728.5927748345803
+CREATE state = 0 quantity = 341 tnext = 728.8046818399414
+PROCESS state = 0 quantity = 341 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 728.8046818399414
+CREATE state = 0 quantity = 342 tnext = 734.7683625156822
+PROCESS state = 1 quantity = 341 tnext = 729.7252957221766
+failure = 0
+
+It's time for event in PROCESS, time = 729.7252957221766
+CREATE state = 0 quantity = 342 tnext = 734.7683625156822
+PROCESS state = 0 quantity = 342 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 734.7683625156822
+CREATE state = 0 quantity = 343 tnext = 740.0984759230589
+PROCESS state = 1 quantity = 342 tnext = 735.0413653113923
+failure = 0
+
+It's time for event in PROCESS, time = 735.0413653113923
+CREATE state = 0 quantity = 343 tnext = 740.0984759230589
+PROCESS state = 0 quantity = 343 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 740.0984759230589
+CREATE state = 0 quantity = 344 tnext = 740.4886357205968
+PROCESS state = 1 quantity = 343 tnext = 740.3182603880227
+failure = 0
+
+It's time for event in PROCESS, time = 740.3182603880227
+CREATE state = 0 quantity = 344 tnext = 740.4886357205968
+PROCESS state = 0 quantity = 344 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 740.4886357205968
+CREATE state = 0 quantity = 345 tnext = 743.876911132069
+PROCESS state = 1 quantity = 344 tnext = 740.5238094729283
+failure = 0
+
+It's time for event in PROCESS, time = 740.5238094729283
+CREATE state = 0 quantity = 345 tnext = 743.876911132069
+PROCESS state = 0 quantity = 345 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 743.876911132069
+CREATE state = 0 quantity = 346 tnext = 752.1169978868171
+PROCESS state = 1 quantity = 345 tnext = 745.2539537329587
+failure = 0
+
+It's time for event in PROCESS, time = 745.2539537329587
+CREATE state = 0 quantity = 346 tnext = 752.1169978868171
+PROCESS state = 0 quantity = 346 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 752.1169978868171
+CREATE state = 0 quantity = 347 tnext = 756.7562416031501
+PROCESS state = 1 quantity = 346 tnext = 753.1603757788511
+failure = 0
+
+It's time for event in PROCESS, time = 753.1603757788511
+CREATE state = 0 quantity = 347 tnext = 756.7562416031501
+PROCESS state = 0 quantity = 347 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 756.7562416031501
+CREATE state = 0 quantity = 348 tnext = 760.5189915153105
+PROCESS state = 1 quantity = 347 tnext = 757.2252606840517
+failure = 0
+
+It's time for event in PROCESS, time = 757.2252606840517
+CREATE state = 0 quantity = 348 tnext = 760.5189915153105
+PROCESS state = 0 quantity = 348 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 760.5189915153105
+CREATE state = 0 quantity = 349 tnext = 762.316075356859
+PROCESS state = 1 quantity = 348 tnext = 760.9986029734397
+failure = 0
+
+It's time for event in PROCESS, time = 760.9986029734397
+CREATE state = 0 quantity = 349 tnext = 762.316075356859
+PROCESS state = 0 quantity = 349 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 762.316075356859
+CREATE state = 0 quantity = 350 tnext = 765.356143063473
+PROCESS state = 1 quantity = 349 tnext = 763.5280843730669
+failure = 0
+
+It's time for event in PROCESS, time = 763.5280843730669
+CREATE state = 0 quantity = 350 tnext = 765.356143063473
+PROCESS state = 0 quantity = 350 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 765.356143063473
+CREATE state = 0 quantity = 351 tnext = 767.113621092557
+PROCESS state = 1 quantity = 350 tnext = 767.5631341889971
+failure = 0
+
+It's time for event in CREATE, time = 767.113621092557
+CREATE state = 0 quantity = 352 tnext = 767.4542737275659
+PROCESS state = 1 quantity = 350 tnext = 767.5631341889971
+failure = 0
+
+It's time for event in CREATE, time = 767.4542737275659
+CREATE state = 0 quantity = 353 tnext = 767.9100588039545
+PROCESS state = 1 quantity = 350 tnext = 767.5631341889971
+failure = 0
+
+It's time for event in PROCESS, time = 767.5631341889971
+CREATE state = 0 quantity = 353 tnext = 767.9100588039545
+PROCESS state = 1 quantity = 351 tnext = 767.9649075147913
+failure = 0
+
+It's time for event in CREATE, time = 767.9100588039545
+CREATE state = 0 quantity = 354 tnext = 774.1748844758051
+PROCESS state = 1 quantity = 351 tnext = 767.9649075147913
+failure = 0
+
+It's time for event in PROCESS, time = 767.9649075147913
+CREATE state = 0 quantity = 354 tnext = 774.1748844758051
+PROCESS state = 1 quantity = 352 tnext = 770.0219143597194
+failure = 0
+
+It's time for event in PROCESS, time = 770.0219143597194
+CREATE state = 0 quantity = 354 tnext = 774.1748844758051
+PROCESS state = 1 quantity = 353 tnext = 770.5976084339342
+failure = 0
+
+It's time for event in PROCESS, time = 770.5976084339342
+CREATE state = 0 quantity = 354 tnext = 774.1748844758051
+PROCESS state = 0 quantity = 354 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 774.1748844758051
+CREATE state = 0 quantity = 355 tnext = 774.484519204649
+PROCESS state = 1 quantity = 354 tnext = 775.3101741271557
+failure = 0
+
+It's time for event in CREATE, time = 774.484519204649
+CREATE state = 0 quantity = 356 tnext = 775.3587298670113
+PROCESS state = 1 quantity = 354 tnext = 775.3101741271557
+failure = 0
+
+It's time for event in PROCESS, time = 775.3101741271557
+CREATE state = 0 quantity = 356 tnext = 775.3587298670113
+PROCESS state = 1 quantity = 355 tnext = 775.4825493963981
+failure = 0
+
+It's time for event in CREATE, time = 775.3587298670113
+CREATE state = 0 quantity = 357 tnext = 777.722489888179
+PROCESS state = 1 quantity = 355 tnext = 775.4825493963981
+failure = 0
+
+It's time for event in PROCESS, time = 775.4825493963981
+CREATE state = 0 quantity = 357 tnext = 777.722489888179
+PROCESS state = 1 quantity = 356 tnext = 775.5631410206769
+failure = 0
+
+It's time for event in PROCESS, time = 775.5631410206769
+CREATE state = 0 quantity = 357 tnext = 777.722489888179
+PROCESS state = 0 quantity = 357 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 777.722489888179
+CREATE state = 0 quantity = 358 tnext = 779.2126547237663
+PROCESS state = 1 quantity = 357 tnext = 778.1323150124778
+failure = 0
+
+It's time for event in PROCESS, time = 778.1323150124778
+CREATE state = 0 quantity = 358 tnext = 779.2126547237663
+PROCESS state = 0 quantity = 358 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 779.2126547237663
+CREATE state = 0 quantity = 359 tnext = 783.3234727381617
+PROCESS state = 1 quantity = 358 tnext = 780.1472753565183
+failure = 0
+
+It's time for event in PROCESS, time = 780.1472753565183
+CREATE state = 0 quantity = 359 tnext = 783.3234727381617
+PROCESS state = 0 quantity = 359 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 783.3234727381617
+CREATE state = 0 quantity = 360 tnext = 784.2333409044986
+PROCESS state = 1 quantity = 359 tnext = 784.9547428397141
+failure = 0
+
+It's time for event in CREATE, time = 784.2333409044986
+CREATE state = 0 quantity = 361 tnext = 785.6577591969119
+PROCESS state = 1 quantity = 359 tnext = 784.9547428397141
+failure = 0
+
+It's time for event in PROCESS, time = 784.9547428397141
+CREATE state = 0 quantity = 361 tnext = 785.6577591969119
+PROCESS state = 1 quantity = 360 tnext = 786.0208693290822
+failure = 0
+
+It's time for event in CREATE, time = 785.6577591969119
+CREATE state = 0 quantity = 362 tnext = 785.6892916194499
+PROCESS state = 1 quantity = 360 tnext = 786.0208693290822
+failure = 0
+
+It's time for event in CREATE, time = 785.6892916194499
+CREATE state = 0 quantity = 363 tnext = 787.08374386672
+PROCESS state = 1 quantity = 360 tnext = 786.0208693290822
+failure = 0
+
+It's time for event in PROCESS, time = 786.0208693290822
+CREATE state = 0 quantity = 363 tnext = 787.08374386672
+PROCESS state = 1 quantity = 361 tnext = 786.4087104398743
+failure = 0
+
+It's time for event in PROCESS, time = 786.4087104398743
+CREATE state = 0 quantity = 363 tnext = 787.08374386672
+PROCESS state = 1 quantity = 362 tnext = 787.9799611573602
+failure = 0
+
+It's time for event in CREATE, time = 787.08374386672
+CREATE state = 0 quantity = 364 tnext = 788.7022215449944
+PROCESS state = 1 quantity = 362 tnext = 787.9799611573602
+failure = 0
+
+It's time for event in PROCESS, time = 787.9799611573602
+CREATE state = 0 quantity = 364 tnext = 788.7022215449944
+PROCESS state = 1 quantity = 363 tnext = 788.1359665404368
+failure = 0
+
+It's time for event in PROCESS, time = 788.1359665404368
+CREATE state = 0 quantity = 364 tnext = 788.7022215449944
+PROCESS state = 0 quantity = 364 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 788.7022215449944
+CREATE state = 0 quantity = 365 tnext = 790.9838076935471
+PROCESS state = 1 quantity = 364 tnext = 789.0702042713658
+failure = 0
+
+It's time for event in PROCESS, time = 789.0702042713658
+CREATE state = 0 quantity = 365 tnext = 790.9838076935471
+PROCESS state = 0 quantity = 365 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 790.9838076935471
+CREATE state = 0 quantity = 366 tnext = 792.7995981487868
+PROCESS state = 1 quantity = 365 tnext = 791.8800790816813
+failure = 0
+
+It's time for event in PROCESS, time = 791.8800790816813
+CREATE state = 0 quantity = 366 tnext = 792.7995981487868
+PROCESS state = 0 quantity = 366 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 792.7995981487868
+CREATE state = 0 quantity = 367 tnext = 793.7234935113995
+PROCESS state = 1 quantity = 366 tnext = 793.4045235713812
+failure = 0
+
+It's time for event in PROCESS, time = 793.4045235713812
+CREATE state = 0 quantity = 367 tnext = 793.7234935113995
+PROCESS state = 0 quantity = 367 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 793.7234935113995
+CREATE state = 0 quantity = 368 tnext = 796.2282331314505
+PROCESS state = 1 quantity = 367 tnext = 793.9950452481114
+failure = 0
+
+It's time for event in PROCESS, time = 793.9950452481114
+CREATE state = 0 quantity = 368 tnext = 796.2282331314505
+PROCESS state = 0 quantity = 368 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 796.2282331314505
+CREATE state = 0 quantity = 369 tnext = 797.2251424381116
+PROCESS state = 1 quantity = 368 tnext = 797.6313713147326
+failure = 0
+
+It's time for event in CREATE, time = 797.2251424381116
+CREATE state = 0 quantity = 370 tnext = 798.2753670331626
+PROCESS state = 1 quantity = 368 tnext = 797.6313713147326
+failure = 0
+
+It's time for event in PROCESS, time = 797.6313713147326
+CREATE state = 0 quantity = 370 tnext = 798.2753670331626
+PROCESS state = 1 quantity = 369 tnext = 798.0893810528663
+failure = 0
+
+It's time for event in PROCESS, time = 798.0893810528663
+CREATE state = 0 quantity = 370 tnext = 798.2753670331626
+PROCESS state = 0 quantity = 370 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 798.2753670331626
+CREATE state = 0 quantity = 371 tnext = 798.6056900687462
+PROCESS state = 1 quantity = 370 tnext = 800.0029724149624
+failure = 0
+
+It's time for event in CREATE, time = 798.6056900687462
+CREATE state = 0 quantity = 372 tnext = 802.9488855927251
+PROCESS state = 1 quantity = 370 tnext = 800.0029724149624
+failure = 0
+
+It's time for event in PROCESS, time = 800.0029724149624
+CREATE state = 0 quantity = 372 tnext = 802.9488855927251
+PROCESS state = 1 quantity = 371 tnext = 801.1149407775238
+failure = 0
+
+It's time for event in PROCESS, time = 801.1149407775238
+CREATE state = 0 quantity = 372 tnext = 802.9488855927251
+PROCESS state = 0 quantity = 372 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 802.9488855927251
+CREATE state = 0 quantity = 373 tnext = 808.3004116799993
+PROCESS state = 1 quantity = 372 tnext = 803.2575882406364
+failure = 0
+
+It's time for event in PROCESS, time = 803.2575882406364
+CREATE state = 0 quantity = 373 tnext = 808.3004116799993
+PROCESS state = 0 quantity = 373 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 808.3004116799993
+CREATE state = 0 quantity = 374 tnext = 809.0218285573006
+PROCESS state = 1 quantity = 373 tnext = 810.7846199581968
+failure = 0
+
+It's time for event in CREATE, time = 809.0218285573006
+CREATE state = 0 quantity = 375 tnext = 810.4850754521182
+PROCESS state = 1 quantity = 373 tnext = 810.7846199581968
+failure = 0
+
+It's time for event in CREATE, time = 810.4850754521182
+CREATE state = 0 quantity = 376 tnext = 811.8892746590939
+PROCESS state = 1 quantity = 373 tnext = 810.7846199581968
+failure = 0
+
+It's time for event in PROCESS, time = 810.7846199581968
+CREATE state = 0 quantity = 376 tnext = 811.8892746590939
+PROCESS state = 1 quantity = 374 tnext = 811.2506170861162
+failure = 0
+
+It's time for event in PROCESS, time = 811.2506170861162
+CREATE state = 0 quantity = 376 tnext = 811.8892746590939
+PROCESS state = 1 quantity = 375 tnext = 811.4804077112244
+failure = 0
+
+It's time for event in PROCESS, time = 811.4804077112244
+CREATE state = 0 quantity = 376 tnext = 811.8892746590939
+PROCESS state = 0 quantity = 376 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 811.8892746590939
+CREATE state = 0 quantity = 377 tnext = 812.1877714803735
+PROCESS state = 1 quantity = 376 tnext = 813.006738308727
+failure = 0
+
+It's time for event in CREATE, time = 812.1877714803735
+CREATE state = 0 quantity = 378 tnext = 812.9400331962045
+PROCESS state = 1 quantity = 376 tnext = 813.006738308727
+failure = 0
+
+It's time for event in CREATE, time = 812.9400331962045
+CREATE state = 0 quantity = 379 tnext = 813.499525042613
+PROCESS state = 1 quantity = 376 tnext = 813.006738308727
+failure = 0
+
+It's time for event in PROCESS, time = 813.006738308727
+CREATE state = 0 quantity = 379 tnext = 813.499525042613
+PROCESS state = 1 quantity = 377 tnext = 813.588496649702
+failure = 0
+
+It's time for event in CREATE, time = 813.499525042613
+CREATE state = 0 quantity = 380 tnext = 813.946064299018
+PROCESS state = 1 quantity = 377 tnext = 813.588496649702
+failure = 0
+
+It's time for event in PROCESS, time = 813.588496649702
+CREATE state = 0 quantity = 380 tnext = 813.946064299018
+PROCESS state = 1 quantity = 378 tnext = 813.6276648887987
+failure = 0
+
+It's time for event in PROCESS, time = 813.6276648887987
+CREATE state = 0 quantity = 380 tnext = 813.946064299018
+PROCESS state = 1 quantity = 379 tnext = 814.7428291506347
+failure = 0
+
+It's time for event in CREATE, time = 813.946064299018
+CREATE state = 0 quantity = 381 tnext = 814.6848447408811
+PROCESS state = 1 quantity = 379 tnext = 814.7428291506347
+failure = 0
+
+It's time for event in CREATE, time = 814.6848447408811
+CREATE state = 0 quantity = 382 tnext = 815.1267770037938
+PROCESS state = 1 quantity = 379 tnext = 814.7428291506347
+failure = 0
+
+It's time for event in PROCESS, time = 814.7428291506347
+CREATE state = 0 quantity = 382 tnext = 815.1267770037938
+PROCESS state = 1 quantity = 380 tnext = 815.0374042363596
+failure = 0
+
+It's time for event in PROCESS, time = 815.0374042363596
+CREATE state = 0 quantity = 382 tnext = 815.1267770037938
+PROCESS state = 1 quantity = 381 tnext = 816.1754362771503
+failure = 0
+
+It's time for event in CREATE, time = 815.1267770037938
+CREATE state = 0 quantity = 383 tnext = 816.6388450882264
+PROCESS state = 1 quantity = 381 tnext = 816.1754362771503
+failure = 0
+
+It's time for event in PROCESS, time = 816.1754362771503
+CREATE state = 0 quantity = 383 tnext = 816.6388450882264
+PROCESS state = 1 quantity = 382 tnext = 816.690220192836
+failure = 0
+
+It's time for event in CREATE, time = 816.6388450882264
+CREATE state = 0 quantity = 384 tnext = 819.51423311979
+PROCESS state = 1 quantity = 382 tnext = 816.690220192836
+failure = 0
+
+It's time for event in PROCESS, time = 816.690220192836
+CREATE state = 0 quantity = 384 tnext = 819.51423311979
+PROCESS state = 1 quantity = 383 tnext = 819.5783065302021
+failure = 0
+
+It's time for event in CREATE, time = 819.51423311979
+CREATE state = 0 quantity = 385 tnext = 819.6404951424057
+PROCESS state = 1 quantity = 383 tnext = 819.5783065302021
+failure = 0
+
+It's time for event in PROCESS, time = 819.5783065302021
+CREATE state = 0 quantity = 385 tnext = 819.6404951424057
+PROCESS state = 1 quantity = 384 tnext = 819.7081488526949
+failure = 0
+
+It's time for event in CREATE, time = 819.6404951424057
+CREATE state = 0 quantity = 386 tnext = 821.9132284407583
+PROCESS state = 1 quantity = 384 tnext = 819.7081488526949
+failure = 0
+
+It's time for event in PROCESS, time = 819.7081488526949
+CREATE state = 0 quantity = 386 tnext = 821.9132284407583
+PROCESS state = 1 quantity = 385 tnext = 820.0704659867794
+failure = 0
+
+It's time for event in PROCESS, time = 820.0704659867794
+CREATE state = 0 quantity = 386 tnext = 821.9132284407583
+PROCESS state = 0 quantity = 386 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 821.9132284407583
+CREATE state = 0 quantity = 387 tnext = 823.7011924144923
+PROCESS state = 1 quantity = 386 tnext = 822.5487383787039
+failure = 0
+
+It's time for event in PROCESS, time = 822.5487383787039
+CREATE state = 0 quantity = 387 tnext = 823.7011924144923
+PROCESS state = 0 quantity = 387 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 823.7011924144923
+CREATE state = 0 quantity = 388 tnext = 825.7615675939518
+PROCESS state = 1 quantity = 387 tnext = 824.508632160261
+failure = 0
+
+It's time for event in PROCESS, time = 824.508632160261
+CREATE state = 0 quantity = 388 tnext = 825.7615675939518
+PROCESS state = 0 quantity = 388 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 825.7615675939518
+CREATE state = 0 quantity = 389 tnext = 827.0985578111275
+PROCESS state = 1 quantity = 388 tnext = 825.806701497395
+failure = 0
+
+It's time for event in PROCESS, time = 825.806701497395
+CREATE state = 0 quantity = 389 tnext = 827.0985578111275
+PROCESS state = 0 quantity = 389 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 827.0985578111275
+CREATE state = 0 quantity = 390 tnext = 827.4635630994107
+PROCESS state = 1 quantity = 389 tnext = 827.5156741832452
+failure = 0
+
+It's time for event in CREATE, time = 827.4635630994107
+CREATE state = 0 quantity = 391 tnext = 831.5631313577884
+PROCESS state = 1 quantity = 389 tnext = 827.5156741832452
+failure = 0
+
+It's time for event in PROCESS, time = 827.5156741832452
+CREATE state = 0 quantity = 391 tnext = 831.5631313577884
+PROCESS state = 1 quantity = 390 tnext = 827.7513581985158
+failure = 0
+
+It's time for event in PROCESS, time = 827.7513581985158
+CREATE state = 0 quantity = 391 tnext = 831.5631313577884
+PROCESS state = 0 quantity = 391 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 831.5631313577884
+CREATE state = 0 quantity = 392 tnext = 832.3132511398869
+PROCESS state = 1 quantity = 391 tnext = 831.8966501785883
+failure = 0
+
+It's time for event in PROCESS, time = 831.8966501785883
+CREATE state = 0 quantity = 392 tnext = 832.3132511398869
+PROCESS state = 0 quantity = 392 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 832.3132511398869
+CREATE state = 0 quantity = 393 tnext = 834.2202065964884
+PROCESS state = 1 quantity = 392 tnext = 832.6110696608819
+failure = 0
+
+It's time for event in PROCESS, time = 832.6110696608819
+CREATE state = 0 quantity = 393 tnext = 834.2202065964884
+PROCESS state = 0 quantity = 393 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 834.2202065964884
+CREATE state = 0 quantity = 394 tnext = 836.584091654279
+PROCESS state = 1 quantity = 393 tnext = 834.4633194119625
+failure = 0
+
+It's time for event in PROCESS, time = 834.4633194119625
+CREATE state = 0 quantity = 394 tnext = 836.584091654279
+PROCESS state = 0 quantity = 394 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 836.584091654279
+CREATE state = 0 quantity = 395 tnext = 837.7271728452375
+PROCESS state = 1 quantity = 394 tnext = 838.4834844518164
+failure = 0
+
+It's time for event in CREATE, time = 837.7271728452375
+CREATE state = 0 quantity = 396 tnext = 838.9928492749013
+PROCESS state = 1 quantity = 394 tnext = 838.4834844518164
+failure = 0
+
+It's time for event in PROCESS, time = 838.4834844518164
+CREATE state = 0 quantity = 396 tnext = 838.9928492749013
+PROCESS state = 1 quantity = 395 tnext = 840.108725401096
+failure = 0
+
+It's time for event in CREATE, time = 838.9928492749013
+CREATE state = 0 quantity = 397 tnext = 846.3728810397164
+PROCESS state = 1 quantity = 395 tnext = 840.108725401096
+failure = 0
+
+It's time for event in PROCESS, time = 840.108725401096
+CREATE state = 0 quantity = 397 tnext = 846.3728810397164
+PROCESS state = 1 quantity = 396 tnext = 840.7751642964752
+failure = 0
+
+It's time for event in PROCESS, time = 840.7751642964752
+CREATE state = 0 quantity = 397 tnext = 846.3728810397164
+PROCESS state = 0 quantity = 397 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 846.3728810397164
+CREATE state = 0 quantity = 398 tnext = 847.9164741868265
+PROCESS state = 1 quantity = 397 tnext = 847.671292964125
+failure = 0
+
+It's time for event in PROCESS, time = 847.671292964125
+CREATE state = 0 quantity = 398 tnext = 847.9164741868265
+PROCESS state = 0 quantity = 398 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 847.9164741868265
+CREATE state = 0 quantity = 399 tnext = 851.3445489675954
+PROCESS state = 1 quantity = 398 tnext = 847.969565879118
+failure = 0
+
+It's time for event in PROCESS, time = 847.969565879118
+CREATE state = 0 quantity = 399 tnext = 851.3445489675954
+PROCESS state = 0 quantity = 399 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 851.3445489675954
+CREATE state = 0 quantity = 400 tnext = 852.6295342318485
+PROCESS state = 1 quantity = 399 tnext = 851.5410275023596
+failure = 0
+
+It's time for event in PROCESS, time = 851.5410275023596
+CREATE state = 0 quantity = 400 tnext = 852.6295342318485
+PROCESS state = 0 quantity = 400 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 852.6295342318485
+CREATE state = 0 quantity = 401 tnext = 856.1715671819384
+PROCESS state = 1 quantity = 400 tnext = 852.6392126038572
+failure = 0
+
+It's time for event in PROCESS, time = 852.6392126038572
+CREATE state = 0 quantity = 401 tnext = 856.1715671819384
+PROCESS state = 0 quantity = 401 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 856.1715671819384
+CREATE state = 0 quantity = 402 tnext = 863.5611241322312
+PROCESS state = 1 quantity = 401 tnext = 856.9360485865845
+failure = 0
+
+It's time for event in PROCESS, time = 856.9360485865845
+CREATE state = 0 quantity = 402 tnext = 863.5611241322312
+PROCESS state = 0 quantity = 402 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 863.5611241322312
+CREATE state = 0 quantity = 403 tnext = 868.0716468987623
+PROCESS state = 1 quantity = 402 tnext = 863.9649938706723
+failure = 0
+
+It's time for event in PROCESS, time = 863.9649938706723
+CREATE state = 0 quantity = 403 tnext = 868.0716468987623
+PROCESS state = 0 quantity = 403 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 868.0716468987623
+CREATE state = 0 quantity = 404 tnext = 870.0720739653486
+PROCESS state = 1 quantity = 403 tnext = 869.8090976523332
+failure = 0
+
+It's time for event in PROCESS, time = 869.8090976523332
+CREATE state = 0 quantity = 404 tnext = 870.0720739653486
+PROCESS state = 0 quantity = 404 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 870.0720739653486
+CREATE state = 0 quantity = 405 tnext = 870.8897775326942
+PROCESS state = 1 quantity = 404 tnext = 872.6718799496143
+failure = 0
+
+It's time for event in CREATE, time = 870.8897775326942
+CREATE state = 0 quantity = 406 tnext = 873.4834021589519
+PROCESS state = 1 quantity = 404 tnext = 872.6718799496143
+failure = 0
+
+It's time for event in PROCESS, time = 872.6718799496143
+CREATE state = 0 quantity = 406 tnext = 873.4834021589519
+PROCESS state = 1 quantity = 405 tnext = 875.0684572923961
+failure = 0
+
+It's time for event in CREATE, time = 873.4834021589519
+CREATE state = 0 quantity = 407 tnext = 875.3107786539899
+PROCESS state = 1 quantity = 405 tnext = 875.0684572923961
+failure = 0
+
+It's time for event in PROCESS, time = 875.0684572923961
+CREATE state = 0 quantity = 407 tnext = 875.3107786539899
+PROCESS state = 1 quantity = 406 tnext = 875.1200356871985
+failure = 0
+
+It's time for event in PROCESS, time = 875.1200356871985
+CREATE state = 0 quantity = 407 tnext = 875.3107786539899
+PROCESS state = 0 quantity = 407 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 875.3107786539899
+CREATE state = 0 quantity = 408 tnext = 876.6860365588709
+PROCESS state = 1 quantity = 407 tnext = 875.5670695462682
+failure = 0
+
+It's time for event in PROCESS, time = 875.5670695462682
+CREATE state = 0 quantity = 408 tnext = 876.6860365588709
+PROCESS state = 0 quantity = 408 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 876.6860365588709
+CREATE state = 0 quantity = 409 tnext = 879.0866570650694
+PROCESS state = 1 quantity = 408 tnext = 876.7625306429113
+failure = 0
+
+It's time for event in PROCESS, time = 876.7625306429113
+CREATE state = 0 quantity = 409 tnext = 879.0866570650694
+PROCESS state = 0 quantity = 409 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 879.0866570650694
+CREATE state = 0 quantity = 410 tnext = 883.7177063111097
+PROCESS state = 1 quantity = 409 tnext = 879.6770389259003
+failure = 0
+
+It's time for event in PROCESS, time = 879.6770389259003
+CREATE state = 0 quantity = 410 tnext = 883.7177063111097
+PROCESS state = 0 quantity = 410 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 883.7177063111097
+CREATE state = 0 quantity = 411 tnext = 890.1649643000076
+PROCESS state = 1 quantity = 410 tnext = 885.479033763243
+failure = 0
+
+It's time for event in PROCESS, time = 885.479033763243
+CREATE state = 0 quantity = 411 tnext = 890.1649643000076
+PROCESS state = 0 quantity = 411 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 890.1649643000076
+CREATE state = 0 quantity = 412 tnext = 890.9286771769564
+PROCESS state = 1 quantity = 411 tnext = 890.8735552875565
+failure = 0
+
+It's time for event in PROCESS, time = 890.8735552875565
+CREATE state = 0 quantity = 412 tnext = 890.9286771769564
+PROCESS state = 0 quantity = 412 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 890.9286771769564
+CREATE state = 0 quantity = 413 tnext = 891.1651334625158
+PROCESS state = 1 quantity = 412 tnext = 892.9670101385824
+failure = 0
+
+It's time for event in CREATE, time = 891.1651334625158
+CREATE state = 0 quantity = 414 tnext = 895.9454983501661
+PROCESS state = 1 quantity = 412 tnext = 892.9670101385824
+failure = 0
+
+It's time for event in PROCESS, time = 892.9670101385824
+CREATE state = 0 quantity = 414 tnext = 895.9454983501661
+PROCESS state = 1 quantity = 413 tnext = 893.1769399322387
+failure = 0
+
+It's time for event in PROCESS, time = 893.1769399322387
+CREATE state = 0 quantity = 414 tnext = 895.9454983501661
+PROCESS state = 0 quantity = 414 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 895.9454983501661
+CREATE state = 0 quantity = 415 tnext = 897.684936824504
+PROCESS state = 1 quantity = 414 tnext = 896.0027906465373
+failure = 0
+
+It's time for event in PROCESS, time = 896.0027906465373
+CREATE state = 0 quantity = 415 tnext = 897.684936824504
+PROCESS state = 0 quantity = 415 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 897.684936824504
+CREATE state = 0 quantity = 416 tnext = 898.9650795888331
+PROCESS state = 1 quantity = 415 tnext = 898.7711864075321
+failure = 0
+
+It's time for event in PROCESS, time = 898.7711864075321
+CREATE state = 0 quantity = 416 tnext = 898.9650795888331
+PROCESS state = 0 quantity = 416 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 898.9650795888331
+CREATE state = 0 quantity = 417 tnext = 898.9825373137467
+PROCESS state = 1 quantity = 416 tnext = 899.0412096914677
+failure = 0
+
+It's time for event in CREATE, time = 898.9825373137467
+CREATE state = 0 quantity = 418 tnext = 900.67392028624
+PROCESS state = 1 quantity = 416 tnext = 899.0412096914677
+failure = 0
+
+It's time for event in PROCESS, time = 899.0412096914677
+CREATE state = 0 quantity = 418 tnext = 900.67392028624
+PROCESS state = 1 quantity = 417 tnext = 899.5006360561408
+failure = 0
+
+It's time for event in PROCESS, time = 899.5006360561408
+CREATE state = 0 quantity = 418 tnext = 900.67392028624
+PROCESS state = 0 quantity = 418 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 900.67392028624
+CREATE state = 0 quantity = 419 tnext = 902.0386388850783
+PROCESS state = 1 quantity = 418 tnext = 902.6268370428196
+failure = 0
+
+It's time for event in CREATE, time = 902.0386388850783
+CREATE state = 0 quantity = 420 tnext = 903.4657023930451
+PROCESS state = 1 quantity = 418 tnext = 902.6268370428196
+failure = 0
+
+It's time for event in PROCESS, time = 902.6268370428196
+CREATE state = 0 quantity = 420 tnext = 903.4657023930451
+PROCESS state = 1 quantity = 419 tnext = 902.6577142486439
+failure = 0
+
+It's time for event in PROCESS, time = 902.6577142486439
+CREATE state = 0 quantity = 420 tnext = 903.4657023930451
+PROCESS state = 0 quantity = 420 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 903.4657023930451
+CREATE state = 0 quantity = 421 tnext = 909.2350142997649
+PROCESS state = 1 quantity = 420 tnext = 903.7429214171547
+failure = 0
+
+It's time for event in PROCESS, time = 903.7429214171547
+CREATE state = 0 quantity = 421 tnext = 909.2350142997649
+PROCESS state = 0 quantity = 421 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 909.2350142997649
+CREATE state = 0 quantity = 422 tnext = 910.3253689476184
+PROCESS state = 1 quantity = 421 tnext = 910.4146804941269
+failure = 0
+
+It's time for event in CREATE, time = 910.3253689476184
+CREATE state = 0 quantity = 423 tnext = 910.4664641133202
+PROCESS state = 1 quantity = 421 tnext = 910.4146804941269
+failure = 0
+
+It's time for event in PROCESS, time = 910.4146804941269
+CREATE state = 0 quantity = 423 tnext = 910.4664641133202
+PROCESS state = 1 quantity = 422 tnext = 911.5153669501558
+failure = 0
+
+It's time for event in CREATE, time = 910.4664641133202
+CREATE state = 0 quantity = 424 tnext = 910.748391181117
+PROCESS state = 1 quantity = 422 tnext = 911.5153669501558
+failure = 0
+
+It's time for event in CREATE, time = 910.748391181117
+CREATE state = 0 quantity = 425 tnext = 911.5750109988162
+PROCESS state = 1 quantity = 422 tnext = 911.5153669501558
+failure = 0
+
+It's time for event in PROCESS, time = 911.5153669501558
+CREATE state = 0 quantity = 425 tnext = 911.5750109988162
+PROCESS state = 1 quantity = 423 tnext = 911.6478527493347
+failure = 0
+
+It's time for event in CREATE, time = 911.5750109988162
+CREATE state = 0 quantity = 426 tnext = 912.5637685974604
+PROCESS state = 1 quantity = 423 tnext = 911.6478527493347
+failure = 0
+
+It's time for event in PROCESS, time = 911.6478527493347
+CREATE state = 0 quantity = 426 tnext = 912.5637685974604
+PROCESS state = 1 quantity = 424 tnext = 914.0087320103212
+failure = 0
+
+It's time for event in CREATE, time = 912.5637685974604
+CREATE state = 0 quantity = 427 tnext = 917.3394826478807
+PROCESS state = 1 quantity = 424 tnext = 914.0087320103212
+failure = 0
+
+It's time for event in PROCESS, time = 914.0087320103212
+CREATE state = 0 quantity = 427 tnext = 917.3394826478807
+PROCESS state = 1 quantity = 425 tnext = 914.4652380733799
+failure = 0
+
+It's time for event in PROCESS, time = 914.4652380733799
+CREATE state = 0 quantity = 427 tnext = 917.3394826478807
+PROCESS state = 1 quantity = 426 tnext = 914.7954625762086
+failure = 0
+
+It's time for event in PROCESS, time = 914.7954625762086
+CREATE state = 0 quantity = 427 tnext = 917.3394826478807
+PROCESS state = 0 quantity = 427 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 917.3394826478807
+CREATE state = 0 quantity = 428 tnext = 917.8918194252252
+PROCESS state = 1 quantity = 427 tnext = 917.8230629061185
+failure = 0
+
+It's time for event in PROCESS, time = 917.8230629061185
+CREATE state = 0 quantity = 428 tnext = 917.8918194252252
+PROCESS state = 0 quantity = 428 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 917.8918194252252
+CREATE state = 0 quantity = 429 tnext = 918.8934868888672
+PROCESS state = 1 quantity = 428 tnext = 918.0062215337103
+failure = 0
+
+It's time for event in PROCESS, time = 918.0062215337103
+CREATE state = 0 quantity = 429 tnext = 918.8934868888672
+PROCESS state = 0 quantity = 429 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 918.8934868888672
+CREATE state = 0 quantity = 430 tnext = 928.7956303853284
+PROCESS state = 1 quantity = 429 tnext = 918.9569339607057
+failure = 0
+
+It's time for event in PROCESS, time = 918.9569339607057
+CREATE state = 0 quantity = 430 tnext = 928.7956303853284
+PROCESS state = 0 quantity = 430 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 928.7956303853284
+CREATE state = 0 quantity = 431 tnext = 929.113887953389
+PROCESS state = 1 quantity = 430 tnext = 928.8460216198929
+failure = 0
+
+It's time for event in PROCESS, time = 928.8460216198929
+CREATE state = 0 quantity = 431 tnext = 929.113887953389
+PROCESS state = 0 quantity = 431 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 929.113887953389
+CREATE state = 0 quantity = 432 tnext = 933.8806472618966
+PROCESS state = 1 quantity = 431 tnext = 929.3088851199125
+failure = 0
+
+It's time for event in PROCESS, time = 929.3088851199125
+CREATE state = 0 quantity = 432 tnext = 933.8806472618966
+PROCESS state = 0 quantity = 432 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 933.8806472618966
+CREATE state = 0 quantity = 433 tnext = 934.3780245480607
+PROCESS state = 1 quantity = 432 tnext = 934.0558102532236
+failure = 0
+
+It's time for event in PROCESS, time = 934.0558102532236
+CREATE state = 0 quantity = 433 tnext = 934.3780245480607
+PROCESS state = 0 quantity = 433 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 934.3780245480607
+CREATE state = 0 quantity = 434 tnext = 935.3633310864242
+PROCESS state = 1 quantity = 433 tnext = 935.4911810921951
+failure = 0
+
+It's time for event in CREATE, time = 935.3633310864242
+CREATE state = 0 quantity = 435 tnext = 936.3922863656447
+PROCESS state = 1 quantity = 433 tnext = 935.4911810921951
+failure = 0
+
+It's time for event in PROCESS, time = 935.4911810921951
+CREATE state = 0 quantity = 435 tnext = 936.3922863656447
+PROCESS state = 1 quantity = 434 tnext = 936.3342959905938
+failure = 0
+
+It's time for event in PROCESS, time = 936.3342959905938
+CREATE state = 0 quantity = 435 tnext = 936.3922863656447
+PROCESS state = 0 quantity = 435 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 936.3922863656447
+CREATE state = 0 quantity = 436 tnext = 940.1064196816886
+PROCESS state = 1 quantity = 435 tnext = 936.5344805754592
+failure = 0
+
+It's time for event in PROCESS, time = 936.5344805754592
+CREATE state = 0 quantity = 436 tnext = 940.1064196816886
+PROCESS state = 0 quantity = 436 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 940.1064196816886
+CREATE state = 0 quantity = 437 tnext = 946.5517673566019
+PROCESS state = 1 quantity = 436 tnext = 940.4905724375768
+failure = 0
+
+It's time for event in PROCESS, time = 940.4905724375768
+CREATE state = 0 quantity = 437 tnext = 946.5517673566019
+PROCESS state = 0 quantity = 437 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 946.5517673566019
+CREATE state = 0 quantity = 438 tnext = 947.473325976551
+PROCESS state = 1 quantity = 437 tnext = 947.9739460113503
+failure = 0
+
+It's time for event in CREATE, time = 947.473325976551
+CREATE state = 0 quantity = 439 tnext = 947.7229623147382
+PROCESS state = 1 quantity = 437 tnext = 947.9739460113503
+failure = 0
+
+It's time for event in CREATE, time = 947.7229623147382
+CREATE state = 0 quantity = 440 tnext = 947.7990194428802
+PROCESS state = 1 quantity = 437 tnext = 947.9739460113503
+failure = 0
+
+It's time for event in CREATE, time = 947.7990194428802
+CREATE state = 0 quantity = 441 tnext = 950.6858407604275
+PROCESS state = 1 quantity = 437 tnext = 947.9739460113503
+failure = 0
+
+It's time for event in PROCESS, time = 947.9739460113503
+CREATE state = 0 quantity = 441 tnext = 950.6858407604275
+PROCESS state = 1 quantity = 438 tnext = 948.9184978405868
+failure = 0
+
+It's time for event in PROCESS, time = 948.9184978405868
+CREATE state = 0 quantity = 441 tnext = 950.6858407604275
+PROCESS state = 1 quantity = 439 tnext = 949.5417099389496
+failure = 0
+
+It's time for event in PROCESS, time = 949.5417099389496
+CREATE state = 0 quantity = 441 tnext = 950.6858407604275
+PROCESS state = 1 quantity = 440 tnext = 952.4060959953489
+failure = 0
+
+It's time for event in CREATE, time = 950.6858407604275
+CREATE state = 0 quantity = 442 tnext = 956.2740641081976
+PROCESS state = 1 quantity = 440 tnext = 952.4060959953489
+failure = 0
+
+It's time for event in PROCESS, time = 952.4060959953489
+CREATE state = 0 quantity = 442 tnext = 956.2740641081976
+PROCESS state = 1 quantity = 441 tnext = 952.9704783008218
+failure = 0
+
+It's time for event in PROCESS, time = 952.9704783008218
+CREATE state = 0 quantity = 442 tnext = 956.2740641081976
+PROCESS state = 0 quantity = 442 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 956.2740641081976
+CREATE state = 0 quantity = 443 tnext = 958.4554086242779
+PROCESS state = 1 quantity = 442 tnext = 956.4081960079196
+failure = 0
+
+It's time for event in PROCESS, time = 956.4081960079196
+CREATE state = 0 quantity = 443 tnext = 958.4554086242779
+PROCESS state = 0 quantity = 443 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 958.4554086242779
+CREATE state = 0 quantity = 444 tnext = 961.002562072421
+PROCESS state = 1 quantity = 443 tnext = 960.8474169819582
+failure = 0
+
+It's time for event in PROCESS, time = 960.8474169819582
+CREATE state = 0 quantity = 444 tnext = 961.002562072421
+PROCESS state = 0 quantity = 444 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 961.002562072421
+CREATE state = 0 quantity = 445 tnext = 964.2106777423188
+PROCESS state = 1 quantity = 444 tnext = 961.8559112184415
+failure = 0
+
+It's time for event in PROCESS, time = 961.8559112184415
+CREATE state = 0 quantity = 445 tnext = 964.2106777423188
+PROCESS state = 0 quantity = 445 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 964.2106777423188
+CREATE state = 0 quantity = 446 tnext = 967.5246882643121
+PROCESS state = 1 quantity = 445 tnext = 964.8549961341207
+failure = 0
+
+It's time for event in PROCESS, time = 964.8549961341207
+CREATE state = 0 quantity = 446 tnext = 967.5246882643121
+PROCESS state = 0 quantity = 446 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 967.5246882643121
+CREATE state = 0 quantity = 447 tnext = 977.6991572369184
+PROCESS state = 1 quantity = 446 tnext = 967.5671270221148
+failure = 0
+
+It's time for event in PROCESS, time = 967.5671270221148
+CREATE state = 0 quantity = 447 tnext = 977.6991572369184
+PROCESS state = 0 quantity = 447 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 977.6991572369184
+CREATE state = 0 quantity = 448 tnext = 978.3460473902629
+PROCESS state = 1 quantity = 447 tnext = 978.3944481290368
+failure = 0
+
+It's time for event in CREATE, time = 978.3460473902629
+CREATE state = 0 quantity = 449 tnext = 980.4124211924551
+PROCESS state = 1 quantity = 447 tnext = 978.3944481290368
+failure = 0
+
+It's time for event in PROCESS, time = 978.3944481290368
+CREATE state = 0 quantity = 449 tnext = 980.4124211924551
+PROCESS state = 1 quantity = 448 tnext = 979.1914505075982
+failure = 0
+
+It's time for event in PROCESS, time = 979.1914505075982
+CREATE state = 0 quantity = 449 tnext = 980.4124211924551
+PROCESS state = 0 quantity = 449 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 980.4124211924551
+CREATE state = 0 quantity = 450 tnext = 981.5000769488123
+PROCESS state = 1 quantity = 449 tnext = 980.5749993916273
+failure = 0
+
+It's time for event in PROCESS, time = 980.5749993916273
+CREATE state = 0 quantity = 450 tnext = 981.5000769488123
+PROCESS state = 0 quantity = 450 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 981.5000769488123
+CREATE state = 0 quantity = 451 tnext = 983.1101814612454
+PROCESS state = 1 quantity = 450 tnext = 981.6522012719923
+failure = 0
+
+It's time for event in PROCESS, time = 981.6522012719923
+CREATE state = 0 quantity = 451 tnext = 983.1101814612454
+PROCESS state = 0 quantity = 451 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 983.1101814612454
+CREATE state = 0 quantity = 452 tnext = 983.370164293783
+PROCESS state = 1 quantity = 451 tnext = 983.2471579883331
+failure = 0
+
+It's time for event in PROCESS, time = 983.2471579883331
+CREATE state = 0 quantity = 452 tnext = 983.370164293783
+PROCESS state = 0 quantity = 452 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 983.370164293783
+CREATE state = 0 quantity = 453 tnext = 985.4219865645193
+PROCESS state = 1 quantity = 452 tnext = 983.8820254455287
+failure = 0
+
+It's time for event in PROCESS, time = 983.8820254455287
+CREATE state = 0 quantity = 453 tnext = 985.4219865645193
+PROCESS state = 0 quantity = 453 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 985.4219865645193
+CREATE state = 0 quantity = 454 tnext = 993.5283850283378
+PROCESS state = 1 quantity = 453 tnext = 985.5734990019431
+failure = 0
+
+It's time for event in PROCESS, time = 985.5734990019431
+CREATE state = 0 quantity = 454 tnext = 993.5283850283378
+PROCESS state = 0 quantity = 454 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 993.5283850283378
+CREATE state = 0 quantity = 455 tnext = 995.2833760124674
+PROCESS state = 1 quantity = 454 tnext = 993.8013358079053
+failure = 0
+
+It's time for event in PROCESS, time = 993.8013358079053
+CREATE state = 0 quantity = 455 tnext = 995.2833760124674
+PROCESS state = 0 quantity = 455 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 995.2833760124674
+CREATE state = 0 quantity = 456 tnext = 996.6063281517185
+PROCESS state = 1 quantity = 455 tnext = 995.3178197998601
+failure = 0
+
+It's time for event in PROCESS, time = 995.3178197998601
+CREATE state = 0 quantity = 456 tnext = 996.6063281517185
+PROCESS state = 0 quantity = 456 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 996.6063281517185
+CREATE state = 0 quantity = 457 tnext = 999.4014711964605
+PROCESS state = 1 quantity = 456 tnext = 997.4008412107742
+failure = 0
+
+It's time for event in PROCESS, time = 997.4008412107742
+CREATE state = 0 quantity = 457 tnext = 999.4014711964605
+PROCESS state = 0 quantity = 457 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 999.4014711964605
+CREATE state = 0 quantity = 458 tnext = 1000.0844084758924
+PROCESS state = 1 quantity = 457 tnext = 999.8441220669042
+failure = 0
+
+It's time for event in PROCESS, time = 999.8441220669042
+CREATE state = 0 quantity = 458 tnext = 1000.0844084758924
+PROCESS state = 0 quantity = 458 tnext = 1.7976931348623157E308
+failure = 0
+
+It's time for event in CREATE, time = 1000.0844084758924
+CREATE state = 0 quantity = 459 tnext = 1000.6204354346083
+PROCESS state = 1 quantity = 458 tnext = 1000.7806331543266
+failure = 0
+
+-------------RESULTS-------------
+CREATE quantity = 459
+PROCESS quantity = 458
+mean length of queue = 0.2163605319171904
+failure probability = 0.0
+mean load = 0.3982221186297798
