@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="8 19 579 173"
+   width="579"
+   height="173"
+   font-family="sans-serif"
+   font-size="8"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="petri2b.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:current-layer="svg1"
+     inkscape:zoom="1.5015333"
+     inkscape:cx="187.14204"
+     inkscape:cy="146.1839"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs1">
+    <marker
+       id="a"
+       markerWidth="6"
+       markerHeight="5"
+       refX="5"
+       refY="2.5"
+       orient="auto">
+      <polygon
+         points="0 0,6 2.5,0 5"
+         fill="#000"
+         id="polygon1" />
+    </marker>
+    <marker
+       id="b"
+       markerWidth="6"
+       markerHeight="5"
+       refX="5"
+       refY="2.5"
+       orient="auto-start-reverse">
+      <polygon
+         points="0 0,6 2.5,0 5"
+         fill="#000"
+         id="polygon2" />
+    </marker>
+  </defs>
+  <rect
+     x="8"
+     y="19"
+     width="579"
+     height="173"
+     fill="#ffffff"
+     id="rect1" />
+  <!-- main chain (y=170) -->
+  <circle
+     cx="30"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p0" />
+  <circle
+     cx="105"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p1" />
+  <circle
+     cx="195"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p3" />
+  <circle
+     cx="285"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p5" />
+  <circle
+     cx="380"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p6" />
+  <circle
+     cx="475"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p8" />
+  <circle
+     cx="565"
+     cy="170"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p9" />
+  <!-- machine semaphores (y=100) -->
+  <circle
+     cx="240"
+     cy="100"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p4" />
+  <circle
+     cx="430"
+     cy="100"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p7" />
+  <!-- shared robots pool (top center) -->
+  <circle
+     cx="330"
+     cy="55"
+     r="12"
+     fill="white"
+     stroke="#000"
+     stroke-width="1"
+     id="p2" />
+  <!-- transitions -->
+  <rect
+     x="68"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t0" />
+  <rect
+     x="148"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t1" />
+  <rect
+     x="239"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t2" />
+  <rect
+     x="329"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t3" />
+  <rect
+     x="429"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t4" />
+  <rect
+     x="519"
+     y="159"
+     width="2"
+     height="20"
+     fill="#000"
+     id="t5" />
+  <!-- place labels -->
+  <text
+     x="30"
+     y="152"
+     text-anchor="middle"
+     id="text1">P0</text>
+  <text
+     x="105"
+     y="152"
+     text-anchor="middle"
+     id="text2">P1</text>
+  <text
+     x="195"
+     y="152"
+     text-anchor="middle"
+     id="text3">P3</text>
+  <text
+     x="285"
+     y="152"
+     text-anchor="middle"
+     id="text4">P5</text>
+  <text
+     x="380"
+     y="152"
+     text-anchor="middle"
+     id="text5">P6</text>
+  <text
+     x="475"
+     y="152"
+     text-anchor="middle"
+     id="text6">P8</text>
+  <text
+     x="565"
+     y="152"
+     text-anchor="middle"
+     id="text7">P9</text>
+  <text
+     x="240"
+     y="82"
+     text-anchor="middle"
+     id="text8">P4</text>
+  <text
+     x="430"
+     y="82"
+     text-anchor="middle"
+     id="text9">P7</text>
+  <text
+     x="330"
+     y="37"
+     text-anchor="middle"
+     id="text10">P2</text>
+  <!-- transition labels -->
+  <text
+     x="69"
+     y="156"
+     text-anchor="middle"
+     id="text11">T0</text>
+  <text
+     x="141"
+     y="156"
+     text-anchor="middle"
+     id="text12">T1</text>
+  <text
+     x="232"
+     y="156"
+     text-anchor="middle"
+     id="text13">T2</text>
+  <text
+     x="322"
+     y="156"
+     text-anchor="middle"
+     id="text14">T3</text>
+  <text
+     x="422"
+     y="156"
+     text-anchor="middle"
+     id="text15">T4</text>
+  <text
+     x="524"
+     y="156"
+     text-anchor="middle"
+     id="text16">T5</text>
+  <!-- tokens: P0 single, P2/P4/P7 triple -->
+  <circle
+     cx="30"
+     cy="170"
+     r="3"
+     fill="#000"
+     id="circle16" />
+  <circle
+     cx="330"
+     cy="51"
+     r="2.5"
+     fill="#000"
+     id="circle17" />
+  <circle
+     cx="325"
+     cy="60"
+     r="2.5"
+     fill="#000"
+     id="circle18" />
+  <circle
+     cx="335"
+     cy="60"
+     r="2.5"
+     fill="#000"
+     id="circle19" />
+  <circle
+     cx="240"
+     cy="96"
+     r="2.5"
+     fill="#000"
+     id="circle20" />
+  <circle
+     cx="235"
+     cy="105"
+     r="2.5"
+     fill="#000"
+     id="circle21" />
+  <circle
+     cx="245"
+     cy="105"
+     r="2.5"
+     fill="#000"
+     id="circle22" />
+  <circle
+     cx="430"
+     cy="96"
+     r="2.5"
+     fill="#000"
+     id="circle23" />
+  <circle
+     cx="425"
+     cy="105"
+     r="2.5"
+     fill="#000"
+     id="circle24" />
+  <circle
+     cx="435"
+     cy="105"
+     r="2.5"
+     fill="#000"
+     id="circle25" />
+  <!-- main chain arcs -->
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 42,167 68,167"
+     id="path25" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 68,173 42,173"
+     id="path26" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 70,170 93,170"
+     id="path27" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 117,170 148,170"
+     id="path28" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 150,170 183,170"
+     id="path29" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 207,170 239,170"
+     id="path30" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 241,170 273,170"
+     id="path31" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 297,170 329,170"
+     id="path32" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 331,170 368,170"
+     id="path33" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 392,170 429,170"
+     id="path34" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 431,170 463,170"
+     id="path35" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 487,170 519,170"
+     id="path36" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-end:url(#a)"
+     d="M 521,170 553,170"
+     id="path37" />
+  <!-- machine capacity semaphores (vertical double-headed) -->
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-start:url(#b);marker-end:url(#a)"
+     d="M 240,112 240,159"
+     id="path38" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-start:url(#b);marker-end:url(#a)"
+     d="M 430,112 430,159"
+     id="path39" />
+  <!-- shared robots pool: P2 -> T1, T3, T5 (double-headed) -->
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-start:url(#b);marker-end:url(#a)"
+     d="M 319 61 210 75 149 159"
+     id="path40" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-start:url(#b);marker-end:url(#a)"
+     d="M 330,67 330,159"
+     id="path41" />
+  <path
+     style="fill:none;stroke:#000;stroke-width:1px;marker-start:url(#b);marker-end:url(#a)"
+     d="M 341 61 451 75 520 159"
+     id="path42" />
+</svg>
